@@ -507,6 +507,21 @@ func paramBool(p map[string]interface{}, key string, def bool) bool {
 }
 
 var registry = []ArtDescriptor{
+	// Wave 34: Physical Brushstroke Duo (3D Curved Wedge Palette-Knife Impasto & Abstract Swirling Divisionist Pointillism)
+	{
+		ID: "paletteknifeimpasto", StructName: "paletteKnifeImpasto", Category: "media",
+		DefaultBG: color.RGBA{14, 16, 28, 255}, DefaultPal: "dunhuang",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewPaletteKnifeImpasto(paramInt(p, "slabs", 2400), paramFloat(p, "canvasTex", 1.0), paramFloat(p, "knifeCurl", 1.35))
+		},
+	},
+	{
+		ID: "pointillistlandscape", StructName: "pointillistLandscape", Category: "media",
+		DefaultBG: color.RGBA{14, 18, 34, 255}, DefaultPal: "dunhuang",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewPointillistLandscape(paramInt(p, "dabs", 8200), paramFloat(p, "dabScale", 1.0), paramFloat(p, "divisionMix", 1.0))
+		},
+	},
 	// Wave 33: 3D Voronoi Kintsugi Geode, Triaxial Over-Under Kagome Silk Weave & Conformal Nautilus Chamber Scroll Trio
 	{
 		ID: "kintsugigeode", StructName: "kintsugiGeode", Category: "geom",

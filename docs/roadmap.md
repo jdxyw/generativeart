@@ -491,6 +491,8 @@ A comprehensive technical audit across `generativeart.go`, `platform.go`, `poste
     - Added `PerlinYinYangVortex` (2×2-supersampled 3D shadow-box & gilded silk-brocade Taiji Dual-Sanctuary scroll uniting an upper-left Solar Sanctuary and lower-right Lunar Sanctuary across 9 pyramid-depth-sorted S-bridge silk ribbons) and `PerlinShanshuiScroll` (*Qianli Jiangshan* 3D shadow-box & gilded silk canyon scroll where 10 alternating left- and right-bank Azurite, Malachite, and Cinnabar karst headlands plunge into a meandering S-curve golden-turquoise river valley).
 13. **Wave 33 3D Voronoi Kintsugi Geode, Triaxial Over-Under Kagome Silk Weave & Conformal Nautilus Chamber Scroll Trio (175 Engines & 65 HD Loop GIFs)**:
     - Added `KintsugiGeode` (2×2-supersampled 3D Voronoi Kintsugi gold-river & 4-tier fortification-agate tectonic relief across 24 Lloyd-relaxed plates), `KagomeSilkWeave` (true 3D over-under triaxial Kagome `0°/+60°/-60°` gilded silk-brocade weave with recessed 3-tier cabochon jewel windows), and `NautilusChamberScroll` (branch-cut-free conformal logarithmic-spiral Nautilus shell with 24K gold septa walls and 4-tier recessed mother-of-pearl chambers).
+14. **Wave 34 Physical Brushstroke Duo (177 Engines & 67 HD Loop GIFs)**:
+    - Added `PaletteKnifeImpasto` (3D palette-knife & squeegee oil impasto of 24 sweeping curved wedge smears with thick rolled leading paint beads, flat-scraped marbled oil planes, and feathered broken-color tails) and `PointillistLandscape` (abstract swirling Perlin curl & 3-vortex spiral arabesque pointillist tapestry of 8,200 directional 3D pillowed jewel dabs chained along non-colliding streamline courses over midnight indigo).
 
 
 

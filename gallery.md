@@ -8,16 +8,18 @@ This gallery contains standalone `Go` usage examples and rendered outputs for `g
 
 ## 🎞️ Seamless 600×600 HD Looping GIF Animations (`DrawTimelapseFrames` + `ToGIF`)
 
-| Kintsugi Geode (`kintsugigeode`) | Kagome Silk Weave (`kagomesilkweave`) | Nautilus Chambers (`nautiluschamberscroll`) | Perlin Taiji Scroll (`perlinyinyangvortex`) |
+| Palette-Knife Impasto (`paletteknifeimpasto`) | Arabesque Pointillism (`pointillistlandscape`) | Kintsugi Geode (`kintsugigeode`) | Kagome Silk Weave (`kagomesilkweave`) |
 | :---: | :---: | :---: | :---: |
-| ![Kintsugi Geode Loop](images/kintsugigeode_loop.gif) | ![Kagome Silk Weave Loop](images/kagomesilkweave_loop.gif) | ![Nautilus Chamber Scroll Loop](images/nautiluschamberscroll_loop.gif) | ![Perlin Yin Yang Vortex Loop](images/perlinyinyangvortex_loop.gif) |
-| **Perlin Shanshui Canyon (`perlinshanshuiscroll`)** | **Perlin Canyon Arch (`perlincanyonarch`)** | **Perlin Brocade Fan (`perlinbrocadefan`)** | **Perlin Braided Silk (`perlinbraidedribbons`)** |
-| ![Perlin Shanshui Scroll Loop](images/perlinshanshuiscroll_loop.gif) | ![Perlin Canyon Arch Loop](images/perlincanyonarch_loop.gif) | ![Perlin Brocade Fan Loop](images/perlinbrocadefan_loop.gif) | ![Perlin Braided Ribbons Loop](images/perlinbraidedribbons_loop.gif) |
-| **Perlin Silk-Brocade (`perlinimpastoswirl`)** | **Perlin Sun Scroll (`perlinplumetapestry`)** | **Perlin Velvet Dunes (`perlinvelvetdunes`)** | **Escher Day & Night (`escherdayandnight`)** |
-| ![Perlin Impasto Swirl Loop](images/perlinimpastoswirl_loop.gif) | ![Perlin Plume Tapestry Loop](images/perlinplumetapestry_loop.gif) | ![Perlin Velvet Dunes Loop](images/perlinvelvetdunes_loop.gif) | ![Escher Day and Night Loop](images/escherdayandnight_loop.gif) |
+| ![Palette Knife Impasto Loop](images/paletteknifeimpasto_loop.gif) | ![Pointillist Landscape Loop](images/pointillistlandscape_loop.gif) | ![Kintsugi Geode Loop](images/kintsugigeode_loop.gif) | ![Kagome Silk Weave Loop](images/kagomesilkweave_loop.gif) |
+| **Nautilus Chambers (`nautiluschamberscroll`)** | **Perlin Taiji Scroll (`perlinyinyangvortex`)** | **Perlin Shanshui Canyon (`perlinshanshuiscroll`)** | **Perlin Canyon Arch (`perlincanyonarch`)** |
+| ![Nautilus Chamber Scroll Loop](images/nautiluschamberscroll_loop.gif) | ![Perlin Yin Yang Vortex Loop](images/perlinyinyangvortex_loop.gif) | ![Perlin Shanshui Scroll Loop](images/perlinshanshuiscroll_loop.gif) | ![Perlin Canyon Arch Loop](images/perlincanyonarch_loop.gif) |
+| **Perlin Brocade Fan (`perlinbrocadefan`)** | **Perlin Braided Silk (`perlinbraidedribbons`)** | **Perlin Silk-Brocade (`perlinimpastoswirl`)** | **Perlin Sun Scroll (`perlinplumetapestry`)** |
+| ![Perlin Brocade Fan Loop](images/perlinbrocadefan_loop.gif) | ![Perlin Braided Ribbons Loop](images/perlinbraidedribbons_loop.gif) | ![Perlin Impasto Swirl Loop](images/perlinimpastoswirl_loop.gif) | ![Perlin Plume Tapestry Loop](images/perlinplumetapestry_loop.gif) |
 
 ```bash
-go run ./cmd/genart render -art kintsugigeode            -w 600 -h 600 -frames 20 -delay 8  -out images/kintsugigeode_loop.gif
+go run ./cmd/genart render -art paletteknifeimpasto      -w 600 -h 600 -frames 20 -delay 8  -out images/paletteknifeimpasto_loop.gif
+go run ./cmd/genart render -art pointillistlandscape     -w 600 -h 600 -frames 20 -delay 8  -out images/pointillistlandscape_loop.gif
+go run ./cmd/genart render -art kintsugigeode            -w 600 -h 600 -frames 20 -delay 7  -out images/kintsugigeode_loop.gif
 go run ./cmd/genart render -art kagomesilkweave          -w 600 -h 600 -frames 20 -delay 8  -out images/kagomesilkweave_loop.gif
 go run ./cmd/genart render -art nautiluschamberscroll    -w 600 -h 600 -frames 20 -delay 8  -out images/nautiluschamberscroll_loop.gif
 go run ./cmd/genart render -art perlinyinyangvortex      -w 600 -h 600 -frames 20 -delay 8  -out images/perlinyinyangvortex_loop.gif
@@ -104,6 +106,9 @@ go run ./cmd/genart poster -art voronoicrystal -grid 2x2 -panel 360 -theme light
 
 ## Table of Contents
 
+- [Wave 34: Physical Brushstroke Duo — 3D Curved Wedge Palette-Knife Oil Impasto & Abstract Swirling Divisionist Pointillism](#wave-34-physical-brushstroke-duo--3d-curved-wedge-palette-knife-oil-impasto--abstract-swirling-divisionist-pointillism)
+  - [Palette Knife Impasto](#palette-knife-impasto)
+  - [Pointillist Landscape](#pointillist-landscape)
 - [Wave 33: 3D Voronoi Kintsugi Geode, Triaxial Over-Under Kagome Silk Weave & Conformal Nautilus Chamber Scroll Trio](#wave-33-3d-voronoi-kintsugi-geode-triaxial-over-under-kagome-silk-weave--conformal-nautilus-chamber-scroll-trio)
   - [Kintsugi Geode](#kintsugi-geode)
   - [Kagome Silk Weave](#kagome-silk-weave)
@@ -305,6 +310,62 @@ go run ./cmd/genart poster -art voronoicrystal -grid 2x2 -panel 360 -theme light
   - [Silk Sky](#silk-sky)
   - [Circle Move](#circle-move)
   - [Random Circle](#random-circle)
+
+---
+
+## Wave 34: Physical Brushstroke Duo — 3D Curved Wedge Palette-Knife Oil Impasto & Abstract Swirling Divisionist Pointillism
+
+### Palette Knife Impasto
+
+```go
+package main
+
+import (
+	"image/color"
+
+	"github.com/jdxyw/generativeart"
+	"github.com/jdxyw/generativeart/arts"
+	"github.com/jdxyw/generativeart/common"
+)
+
+func main() {
+	c := generativeart.NewCanva(600, 600)
+	c.SetSeed(20263401)
+	c.SetBackground(color.RGBA{R: 14, G: 16, B: 28, A: 255})
+	c.FillBackground()
+	c.SetColorSchema(common.Dunhuang)
+	c.Draw(arts.NewPaletteKnifeImpasto(2400, 1.0, 1.35))
+	c.ToPNG("paletteknifeimpasto.png")
+}
+```
+
+![Palette Knife Impasto](images/paletteknifeimpasto.png)
+
+### Pointillist Landscape
+
+```go
+package main
+
+import (
+	"image/color"
+
+	"github.com/jdxyw/generativeart"
+	"github.com/jdxyw/generativeart/arts"
+	"github.com/jdxyw/generativeart/common"
+)
+
+func main() {
+	c := generativeart.NewCanva(600, 600)
+	c.SetSeed(20263402)
+	c.SetBackground(color.RGBA{R: 14, G: 18, B: 34, A: 255})
+	c.FillBackground()
+	c.SetColorSchema(common.Dunhuang)
+	c.Draw(arts.NewPointillistLandscape(8200, 1.0, 1.0))
+	c.ToPNG("pointillistlandscape.png")
+}
+```
+
+![Pointillist Landscape](images/pointillistlandscape.png)
 
 ---
 

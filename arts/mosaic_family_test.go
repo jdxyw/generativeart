@@ -121,6 +121,8 @@ func TestMosaicFamilyGenerators(t *testing.T) {
 		{"KintsugiGeode", NewKintsugiGeode(18, 4, 1.35)},
 		{"KagomeSilkWeave", NewKagomeSilkWeave(6, 40, 1.25)},
 		{"NautilusChamberScroll", NewNautilusChamberScroll(14, 4, 1.0)},
+		{"PaletteKnifeImpasto", NewPaletteKnifeImpasto(20, 1.0, 1.35)},
+		{"PointillistLandscape", NewPointillistLandscape(2400, 1.0, 1.0)},
 	}
 
 	for _, tc := range cases {

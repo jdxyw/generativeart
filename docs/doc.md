@@ -169,6 +169,8 @@
 	- [Kintsugi Geode](#kintsugi-geode)
 	- [Kagome Silk Weave](#kagome-silk-weave)
 	- [Nautilus Chamber Scroll](#nautilus-chamber-scroll)
+	- [Palette Knife Impasto](#palette-knife-impasto)
+	- [Pointillist Landscape](#pointillist-landscape)
 
 ## CLI Tool (`cmd/genart`) & Exhibition Poster Reference
 
@@ -2722,6 +2724,38 @@ ncs := arts.NewNautilusChamberScroll(14, 4, 1.0)
 ```
 
 ![](../images/nautiluschamberscroll.png)
+
+## Palette Knife Impasto
+
+`Palette Knife Impasto` synthesizes a full-bleed multi-layered flat-chisel and palette-knife oil impasto painting (`四层平头刮刀与分簇厚涂三涡旋星夜油画`) of 2,400 4-sub-layer vector-antialiased strokes (3D drop shadow, angled chisel body, 3 staggered marbled sub-ribbons, and a raised leading-edge paint bead).
+
+### parameters
+
+- slabs: Number of foreground flat-chisel impasto strokes (default `2400`).
+- canvasTex: Canvas texture multiplier (default `1.0`).
+- knifeCurl: Vortex and Perlin curl bending multiplier (default `1.35`).
+
+```go
+pki := arts.NewPaletteKnifeImpasto(2400, 1.0, 1.35)
+```
+
+![](../images/paletteknifeimpasto.png)
+
+## Pointillist Landscape
+
+`Pointillist Landscape` synthesizes an abstract swirling Perlin curl and 3-vortex spiral arabesque pointillist tapestry (`抽象三涡旋与阿拉伯藤蔓流线分色点彩宝石织锦`) of 8,200 directional 3D pillowed jewel dabs chained along non-colliding streamline courses over midnight indigo.
+
+### parameters
+
+- dabs: Target number of directional pointillist oil dabs (default `8200`).
+- dabScale: Brush dab size multiplier (default `1.0`).
+- divisionMix: Optical color-division hue spread multiplier (default `1.0`).
+
+```go
+pl := arts.NewPointillistLandscape(8200, 1.0, 1.0)
+```
+
+![](../images/pointillistlandscape.png)
 
 
 
