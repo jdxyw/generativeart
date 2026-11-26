@@ -123,6 +123,9 @@ func TestMosaicFamilyGenerators(t *testing.T) {
 		{"NautilusChamberScroll", NewNautilusChamberScroll(14, 4, 1.0)},
 		{"PaletteKnifeImpasto", NewPaletteKnifeImpasto(20, 1.0, 1.35)},
 		{"PointillistLandscape", NewPointillistLandscape(2400, 1.0, 1.0)},
+		{"ConstructivistLoom", NewConstructivistLoom(14, 5, 1.0)},
+		{"ConstructivistEclipse", NewConstructivistEclipse(7, 5, 1.0)},
+		{"ConstructivistOrigami", NewConstructivistOrigami(4, 6, 1.0)},
 	}
 
 	for _, tc := range cases {

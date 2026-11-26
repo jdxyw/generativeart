@@ -171,6 +171,9 @@
 	- [Nautilus Chamber Scroll](#nautilus-chamber-scroll)
 	- [Palette Knife Impasto](#palette-knife-impasto)
 	- [Pointillist Landscape](#pointillist-landscape)
+	- [Constructivist Loom](#constructivist-loom)
+	- [Constructivist Eclipse](#constructivist-eclipse)
+	- [Constructivist Origami](#constructivist-origami)
 
 ## CLI Tool (`cmd/genart`) & Exhibition Poster Reference
 
@@ -2756,6 +2759,54 @@ pl := arts.NewPointillistLandscape(8200, 1.0, 1.0)
 ```
 
 ![](../images/pointillistlandscape.png)
+
+## Constructivist Loom
+
+`Constructivist Loom` synthesizes a Generative Constructivist multi-lane U-bend and diagonal stadium ribbon tapestry (`现代生成构成主义 U 形回环多轨跑道与圆毂穿插浮雕`) where 8 5-lane segmented U-bend tracks weave in 3D shadow-box depth around 4 recessed concentric drum hubs.
+
+### parameters
+
+- tracks: Number of multi-lane U-bend tracks (default `14`).
+- subBands: Number of parallel inlaid sub-lanes per track (default `5`).
+- arcScale: U-bend turning radius multiplier (default `1.0`).
+
+```go
+cl := arts.NewConstructivistLoom(14, 5, 1.0)
+```
+
+![](../images/constructivistloom.png)
+
+## Constructivist Eclipse
+
+`Constructivist Eclipse` synthesizes a Generative Constructivist tectonic-sheared eclipse relief (`现代生成构成主义五断层错位偏心日食与斜切浮雕`) where 7 eccentric multi-ring discs are sliced and tangentially displaced across 5 diagonal fault lines with 45° parity-rotated micro-ribs.
+
+### parameters
+
+- discs: Number of eccentric multi-ring discs (default `7`).
+- faultLines: Number of diagonal tectonic fault planes (default `5`).
+- shearAmp: Tangential fault displacement multiplier (default `1.0`).
+
+```go
+ce := arts.NewConstructivistEclipse(7, 5, 1.0)
+```
+
+![](../images/constructivisteclipse.png)
+
+## Constructivist Origami
+
+`Constructivist Origami` synthesizes a Generative Constructivist $-18^\circ$ tilted golden-ratio subdivision (`现代生成构成主义 -18° 黄金分割模数舱室与百叶浮雕`) of 24 architectural bays housing 3D recessed quarter-circle turbines, brise-soleil louver fins, eccentric bullseyes, and stepped chevrons.
+
+### parameters
+
+- subdivDepth: Recursive golden-ratio subdivision depth (default `5`).
+- louvers: Number of diagonal louver fins per bay (default `6`).
+- tiltAngle: Constructivist diagonal axis tilt multiplier (default `1.0`).
+
+```go
+co := arts.NewConstructivistOrigami(5, 6, 1.0)
+```
+
+![](../images/constructivistorigami.png)
 
 
 

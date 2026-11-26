@@ -507,6 +507,28 @@ func paramBool(p map[string]interface{}, key string, def bool) bool {
 }
 
 var registry = []ArtDescriptor{
+	// Wave 35: Generative Constructivist Trio (Arc-and-Beam Flow Loom, Tectonic Fault-Sliced Eclipse & Tilted Golden-Ratio Modular Relief)
+	{
+		ID: "constructivistloom", StructName: "constructivistLoom", Category: "geom",
+		DefaultBG: color.RGBA{12, 16, 26, 255}, DefaultPal: "dunhuang",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewConstructivistLoom(paramInt(p, "tracks", 14), paramInt(p, "subBands", 5), paramFloat(p, "arcScale", 1.0))
+		},
+	},
+	{
+		ID: "constructivisteclipse", StructName: "constructivistEclipse", Category: "geom",
+		DefaultBG: color.RGBA{12, 16, 28, 255}, DefaultPal: "dunhuang",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewConstructivistEclipse(paramInt(p, "discs", 7), paramInt(p, "faultLines", 5), paramFloat(p, "shearAmp", 1.0))
+		},
+	},
+	{
+		ID: "constructivistorigami", StructName: "constructivistOrigami", Category: "geom",
+		DefaultBG: color.RGBA{12, 16, 28, 255}, DefaultPal: "dunhuang",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewConstructivistOrigami(paramInt(p, "subdivDepth", 5), paramInt(p, "louvers", 6), paramFloat(p, "tiltAngle", 1.0))
+		},
+	},
 	// Wave 34: Physical Brushstroke Duo (3D Curved Wedge Palette-Knife Impasto & Abstract Swirling Divisionist Pointillism)
 	{
 		ID: "paletteknifeimpasto", StructName: "paletteKnifeImpasto", Category: "media",
