@@ -8,15 +8,19 @@ This gallery contains standalone `Go` usage examples and rendered outputs for `g
 
 ## 🎞️ Seamless 600×600 HD Looping GIF Animations (`DrawTimelapseFrames` + `ToGIF`)
 
-| Constructivist Loom (`constructivistloom`) | Constructivist Eclipse (`constructivisteclipse`) | Constructivist Grid (`constructivistorigami`) | Palette-Knife Impasto (`paletteknifeimpasto`) |
+| Impasto Lotus (`impastolotusbloom`) | Impasto Alpine (`impastoalpinecrest`) | Impasto Phoenix (`impastophoenixplume`) | Japanese Kumiko (`kumikolantern`) |
 | :---: | :---: | :---: | :---: |
+| ![Impasto Lotus Bloom Loop](images/impastolotusbloom_loop.gif) | ![Impasto Alpine Crest Loop](images/impastoalpinecrest_loop.gif) | ![Impasto Phoenix Plume Loop](images/impastophoenixplume_loop.gif) | ![Kumiko Lantern Loop](images/kumikolantern_loop.gif) |
+| **Constructivist Loom (`constructivistloom`)** | **Constructivist Eclipse (`constructivisteclipse`)** | **Constructivist Grid (`constructivistorigami`)** | **Palette-Knife Impasto (`paletteknifeimpasto`)** |
 | ![Constructivist Loom Loop](images/constructivistloom_loop.gif) | ![Constructivist Eclipse Loop](images/constructivisteclipse_loop.gif) | ![Constructivist Origami Loop](images/constructivistorigami_loop.gif) | ![Palette Knife Impasto Loop](images/paletteknifeimpasto_loop.gif) |
 | **Arabesque Pointillism (`pointillistlandscape`)** | **Kintsugi Geode (`kintsugigeode`)** | **Kagome Silk Weave (`kagomesilkweave`)** | **Nautilus Chambers (`nautiluschamberscroll`)** |
 | ![Pointillist Landscape Loop](images/pointillistlandscape_loop.gif) | ![Kintsugi Geode Loop](images/kintsugigeode_loop.gif) | ![Kagome Silk Weave Loop](images/kagomesilkweave_loop.gif) | ![Nautilus Chamber Scroll Loop](images/nautiluschamberscroll_loop.gif) |
-| **Perlin Taiji Scroll (`perlinyinyangvortex`)** | **Perlin Shanshui Canyon (`perlinshanshuiscroll`)** | **Perlin Canyon Arch (`perlincanyonarch`)** | **Perlin Brocade Fan (`perlinbrocadefan`)** |
-| ![Perlin Yin Yang Vortex Loop](images/perlinyinyangvortex_loop.gif) | ![Perlin Shanshui Scroll Loop](images/perlinshanshuiscroll_loop.gif) | ![Perlin Canyon Arch Loop](images/perlincanyonarch_loop.gif) | ![Perlin Brocade Fan Loop](images/perlinbrocadefan_loop.gif) |
 
 ```bash
+go run ./cmd/genart render -art impastolotusbloom        -w 600 -h 600 -frames 20 -delay 7  -out images/impastolotusbloom_loop.gif
+go run ./cmd/genart render -art impastoalpinecrest       -w 600 -h 600 -frames 20 -delay 7  -out images/impastoalpinecrest_loop.gif
+go run ./cmd/genart render -art impastophoenixplume      -w 600 -h 600 -frames 20 -delay 7  -out images/impastophoenixplume_loop.gif
+go run ./cmd/genart render -art kumikolantern            -w 600 -h 600 -frames 20 -delay 7  -out images/kumikolantern_loop.gif
 go run ./cmd/genart render -art constructivistloom       -w 600 -h 600 -frames 20 -delay 7  -out images/constructivistloom_loop.gif
 go run ./cmd/genart render -art constructivisteclipse    -w 600 -h 600 -frames 20 -delay 7  -out images/constructivisteclipse_loop.gif
 go run ./cmd/genart render -art constructivistorigami    -w 600 -h 600 -frames 20 -delay 7  -out images/constructivistorigami_loop.gif
@@ -109,6 +113,11 @@ go run ./cmd/genart poster -art voronoicrystal -grid 2x2 -panel 360 -theme light
 
 ## Table of Contents
 
+- [Wave 36: 3D Flat-Chisel Oil Impasto Trio & Japanese Kumiko Hinoki Lattice Quartet](#wave-36-3d-flat-chisel-oil-impasto-trio--japanese-kumiko-hinoki-lattice-quartet)
+  - [Impasto Lotus Bloom](#impasto-lotus-bloom)
+  - [Impasto Alpine Crest](#impasto-alpine-crest)
+  - [Impasto Phoenix Plume](#impasto-phoenix-plume)
+  - [Kumiko Lantern](#kumiko-lantern)
 - [Wave 35: Generative Constructivist Trio — Multi-Lane U-Bend Stadium Loom, Tectonic Fault-Sliced Eclipse & Tilted Golden-Ratio Modular Relief](#wave-35-generative-constructivist-trio--multi-lane-u-bend-stadium-loom-tectonic-fault-sliced-eclipse--tilted-golden-ratio-modular-relief)
   - [Constructivist Loom](#constructivist-loom)
   - [Constructivist Eclipse](#constructivist-eclipse)
@@ -317,6 +326,114 @@ go run ./cmd/genart poster -art voronoicrystal -grid 2x2 -panel 360 -theme light
   - [Silk Sky](#silk-sky)
   - [Circle Move](#circle-move)
   - [Random Circle](#random-circle)
+
+---
+
+## Wave 36: 3D Flat-Chisel Oil Impasto Trio & Japanese Kumiko Hinoki Lattice Quartet
+
+### Impasto Lotus Bloom
+
+```go
+package main
+
+import (
+	"image/color"
+
+	"github.com/jdxyw/generativeart"
+	"github.com/jdxyw/generativeart/arts"
+	"github.com/jdxyw/generativeart/common"
+)
+
+func main() {
+	c := generativeart.NewCanva(600, 600)
+	c.SetSeed(20263604)
+	c.SetBackground(color.RGBA{R: 7, G: 10, B: 22, A: 255})
+	c.FillBackground()
+	c.SetColorSchema(common.Dunhuang)
+	c.Draw(arts.NewImpastoLotusBloom(2500, 10, 1.35))
+	c.ToPNG("impastolotusbloom.png")
+}
+```
+
+![Impasto Lotus Bloom](images/impastolotusbloom.png)
+
+### Impasto Alpine Crest
+
+```go
+package main
+
+import (
+	"image/color"
+
+	"github.com/jdxyw/generativeart"
+	"github.com/jdxyw/generativeart/arts"
+	"github.com/jdxyw/generativeart/common"
+)
+
+func main() {
+	c := generativeart.NewCanva(600, 600)
+	c.SetSeed(20263605)
+	c.SetBackground(color.RGBA{R: 7, G: 11, B: 24, A: 255})
+	c.FillBackground()
+	c.SetColorSchema(common.Dunhuang)
+	c.Draw(arts.NewImpastoAlpineCrest(2500, 5, 1.25))
+	c.ToPNG("impastoalpinecrest.png")
+}
+```
+
+![Impasto Alpine Crest](images/impastoalpinecrest.png)
+
+### Impasto Phoenix Plume
+
+```go
+package main
+
+import (
+	"image/color"
+
+	"github.com/jdxyw/generativeart"
+	"github.com/jdxyw/generativeart/arts"
+	"github.com/jdxyw/generativeart/common"
+)
+
+func main() {
+	c := generativeart.NewCanva(600, 600)
+	c.SetSeed(20263606)
+	c.SetBackground(color.RGBA{R: 8, G: 9, B: 22, A: 255})
+	c.FillBackground()
+	c.SetColorSchema(common.Dunhuang)
+	c.Draw(arts.NewImpastoPhoenixPlume(2500, 8, 1.35))
+	c.ToPNG("impastophoenixplume.png")
+}
+```
+
+![Impasto Phoenix Plume](images/impastophoenixplume.png)
+
+### Kumiko Lantern
+
+```go
+package main
+
+import (
+	"image/color"
+
+	"github.com/jdxyw/generativeart"
+	"github.com/jdxyw/generativeart/arts"
+	"github.com/jdxyw/generativeart/common"
+)
+
+func main() {
+	c := generativeart.NewCanva(600, 600)
+	c.SetSeed(20263602)
+	c.SetBackground(color.RGBA{R: 16, G: 26, B: 46, A: 255})
+	c.FillBackground()
+	c.SetColorSchema(common.Dunhuang)
+	c.Draw(arts.NewKumikoLantern(7, 4, 1.0))
+	c.ToPNG("kumikolantern.png")
+}
+```
+
+![Kumiko Lantern](images/kumikolantern.png)
 
 ---
 

@@ -507,6 +507,35 @@ func paramBool(p map[string]interface{}, key string, def bool) bool {
 }
 
 var registry = []ArtDescriptor{
+	// Wave 36: 3D Flat-Chisel Oil Impasto Trio & Japanese Kumiko Hinoki Lattice Quartet
+	{
+		ID: "impastolotusbloom", StructName: "impastoLotusBloom", Category: "media",
+		DefaultBG: color.RGBA{7, 10, 22, 255}, DefaultPal: "dunhuang",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewImpastoLotusBloom(paramInt(p, "slabs", 2500), paramInt(p, "petals", 10), paramFloat(p, "spiralCurl", 1.35))
+		},
+	},
+	{
+		ID: "impastoalpinecrest", StructName: "impastoAlpineCrest", Category: "media",
+		DefaultBG: color.RGBA{7, 11, 24, 255}, DefaultPal: "dunhuang",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewImpastoAlpineCrest(paramInt(p, "slabs", 2500), paramInt(p, "ridgeFolds", 5), paramFloat(p, "ridgeAmp", 1.25))
+		},
+	},
+	{
+		ID: "impastophoenixplume", StructName: "impastoPhoenixPlume", Category: "media",
+		DefaultBG: color.RGBA{8, 9, 22, 255}, DefaultPal: "dunhuang",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewImpastoPhoenixPlume(paramInt(p, "slabs", 2500), paramInt(p, "plumeArcs", 8), paramFloat(p, "wingSpan", 1.35))
+		},
+	},
+	{
+		ID: "kumikolantern", StructName: "kumikoLantern", Category: "geom",
+		DefaultBG: color.RGBA{16, 26, 46, 255}, DefaultPal: "dunhuang",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewKumikoLantern(paramInt(p, "cellScale", 7), paramInt(p, "tiers", 4), paramFloat(p, "ribWidth", 1.0))
+		},
+	},
 	// Wave 35: Generative Constructivist Trio (Arc-and-Beam Flow Loom, Tectonic Fault-Sliced Eclipse & Tilted Golden-Ratio Modular Relief)
 	{
 		ID: "constructivistloom", StructName: "constructivistLoom", Category: "geom",

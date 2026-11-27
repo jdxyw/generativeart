@@ -2808,6 +2808,70 @@ co := arts.NewConstructivistOrigami(5, 6, 1.0)
 
 ![](../images/constructivistorigami.png)
 
+## Impasto Lotus Bloom
+
+`Impasto Lotus Bloom` synthesizes a full-bleed 4-sub-layer flat-chisel & palette-knife oil impasto painting (`四层平头刮刀厚涂：五重宝相金莲星璇、花蕊涡眼与孔雀花萼`) where a clockwise golden stamen spiral core is surrounded by 5 counter-spiraling ruby, amethyst, and peacock-teal lotus petal vortices.
+
+### parameters
+
+- slabs: Total number of 4-sub-layer flat-chisel impasto strokes (default `2500`).
+- petals: Petal harmonic modulation count (default `10`).
+- spiralCurl: Vortex spiral strength multiplier (default `1.35`).
+
+```go
+ilb := arts.NewImpastoLotusBloom(2500, 10, 1.35)
+```
+
+![](../images/impastolotusbloom.png)
+
+## Impasto Alpine Crest
+
+`Impasto Alpine Crest` synthesizes a full-bleed 4-sub-layer flat-chisel & palette-knife oil impasto painting (`四层平头刮刀厚涂：千里金碧山脊急流、双曜云海与碧水涡池`) uniting twin solar/twilight sky vortices, a sweeping S-curve Azurite-and-Malachite alpine ridge jet stream, and twin turquoise lagoon whirlpools.
+
+### parameters
+
+- slabs: Total number of 4-sub-layer flat-chisel impasto strokes (default `2500`).
+- ridgeFolds: Number of mountain fold harmonics (default `5`).
+- ridgeAmp: Vortex & ridge flow strength multiplier (default `1.25`).
+
+```go
+iac := arts.NewImpastoAlpineCrest(2500, 5, 1.25)
+```
+
+![](../images/impastoalpinecrest.png)
+
+## Impasto Phoenix Plume
+
+`Impasto Phoenix Plume` synthesizes a full-bleed 4-sub-layer flat-chisel & palette-knife oil impasto painting (`四层平头刮刀厚涂：浴火凤羽双翼偶极涡旋与孔雀眼斑尾翎`) driven by an ascending golden spine jet, two fiery crimson-gold phoenix wing vortices, and two peacock-turquoise tail ocelli whirlpools.
+
+### parameters
+
+- slabs: Total number of 4-sub-layer flat-chisel impasto strokes (default `2500`).
+- plumeArcs: Plume harmonic count (default `8`).
+- wingSpan: Wing dipole vortex strength multiplier (default `1.35`).
+
+```go
+ipp := arts.NewImpastoPhoenixPlume(2500, 8, 1.35)
+```
+
+![](../images/impastophoenixplume.png)
+
+## Kumiko Lantern
+
+`Kumiko Lantern` synthesizes a 3D Japanese Kumiko Hinoki and Jindai-Sugi woodwork screen (`日本传统组子细工：麻叶纹、樱花格、多重桧木花窗与背光和纸浮雕`) with exact $D_6$ Asanoha hemp-leaf and Goma infill struts, a 12-petal Urushi sakura ring, an octagonal frame, and a glowing backlit Washi paper sunset gradient.
+
+### parameters
+
+- cellScale: Hexagonal Kumiko lattice frequency across the canvas (default `7`).
+- tiers: Number of architectural woodwork depth tiers (default `4`).
+- ribWidth: Wood strut thickness multiplier (default `1.0`).
+
+```go
+kl := arts.NewKumikoLantern(7, 4, 1.0)
+```
+
+![](../images/kumikolantern.png)
+
 
 
 

@@ -4,7 +4,7 @@
 [![Go Report Card](https://goreportcard.com/badge/github.com/jdxyw/generativeart)](https://goreportcard.com/report/github.com/jdxyw/generativeart)
 [![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/jdxyw/generativeart/master/LICENSE)
 
-`generativeart` is a pure-`Go` generative art engine and algorithm collection supporting **180 generative art types** across Generative Constructivism (`ConstructivistLoom`, `ConstructivistEclipse`, `ConstructivistOrigami`), 3D flat-chisel palette-knife oil impasto, abstract swirling arabesque Divisionist pointillism, 3D Voronoi Kintsugi fortification-agate plates, true 3D over-under triaxial Kagome silk-brocade weaves, conformal logarithmic-spiral Nautilus chambers, 3D Perlin shadow-box paper-cut scrolls, Taiji dual-sanctuary S-bridges, winding Shanshui river canyons, gilded silk-brocade reliefs & wind-combed dunes (`PaletteKnifeImpasto`, `PointillistLandscape`, `KintsugiGeode`, `KagomeSilkWeave`, `NautilusChamberScroll`, `PerlinYinYangVortex`, `PerlinShanshuiScroll`, `PerlinCanyonArch`, `PerlinBrocadeFan`, `PerlinBraidedRibbons`, `PerlinImpastoSwirl`, `PerlinPlumeTapestry`, `PerlinVelvetDunes`), M.C. Escher isohedral & conformal spiral metamorphosis woodcuts (*Day and Night*, *Path of Life / Whirlpools*, *Metamorphosis*), Descartes-Soddy Apollonian sphere packings, 10-fold Penrose P3 quasicrystal cloisonné medallions, 3D Alhambra Muqarnas honeycomb stalactite domes, Brazilian fortification agate geodes, Imperial Fabergé guilloché enamels, 3D Polar Aurora Borealis draperies, 3D depth-sorted Hopf & Lorenz silk sculptures, 3D laser-cut volcanic reliefs, 3D G-Buffer photonic feather & solar coronal plumes, bioluminescent deep-sea medusae, collision-free Fidenza lacquer looms, cloisonné enamel rose mandalas, flow fields, strange attractors, 3D terrain geomorphology, biological morphogenesis, 3D SDF raymarching, 3D dielectric refraction & caustics, spherical harmonics, general-relativistic gravitational lensing, complex phase portraits, differential topology, non-Euclidean geometry, Jean "Mœbius" Giraud *Ligne Claire* sci-fi printmaking, Piranesi/Dürer/Kepler Weingarten principal-curvature copperplate engraving, quasicrystals, stained-glass mosaics, 3D origami, and traditional printmaking.
+`generativeart` is a pure-`Go` generative art engine and algorithm collection supporting **184 generative art types** across 3D 4-sub-layer flat-chisel & palette-knife oil impasto (`PaletteKnifeImpasto`, `ImpastoLotusBloom`, `ImpastoAlpineCrest`, `ImpastoPhoenixPlume`), 3D Japanese Kumiko Hinoki woodwork lattices (`KumikoLantern`), Generative Constructivism (`ConstructivistLoom`, `ConstructivistEclipse`, `ConstructivistOrigami`), abstract swirling arabesque Divisionist pointillism, 3D Voronoi Kintsugi fortification-agate plates, true 3D over-under triaxial Kagome silk-brocade weaves, conformal logarithmic-spiral Nautilus chambers, 3D Perlin shadow-box paper-cut scrolls, Taiji dual-sanctuary S-bridges, winding Shanshui river canyons, gilded silk-brocade reliefs & wind-combed dunes (`PaletteKnifeImpasto`, `PointillistLandscape`, `KintsugiGeode`, `KagomeSilkWeave`, `NautilusChamberScroll`, `PerlinYinYangVortex`, `PerlinShanshuiScroll`, `PerlinCanyonArch`, `PerlinBrocadeFan`, `PerlinBraidedRibbons`, `PerlinImpastoSwirl`, `PerlinPlumeTapestry`, `PerlinVelvetDunes`), M.C. Escher isohedral & conformal spiral metamorphosis woodcuts (*Day and Night*, *Path of Life / Whirlpools*, *Metamorphosis*), Descartes-Soddy Apollonian sphere packings, 10-fold Penrose P3 quasicrystal cloisonné medallions, 3D Alhambra Muqarnas honeycomb stalactite domes, Brazilian fortification agate geodes, Imperial Fabergé guilloché enamels, 3D Polar Aurora Borealis draperies, 3D depth-sorted Hopf & Lorenz silk sculptures, 3D laser-cut volcanic reliefs, 3D G-Buffer photonic feather & solar coronal plumes, bioluminescent deep-sea medusae, collision-free Fidenza lacquer looms, cloisonné enamel rose mandalas, flow fields, strange attractors, 3D terrain geomorphology, biological morphogenesis, 3D SDF raymarching, 3D dielectric refraction & caustics, spherical harmonics, general-relativistic gravitational lensing, complex phase portraits, differential topology, non-Euclidean geometry, Jean "Mœbius" Giraud *Ligne Claire* sci-fi printmaking, Piranesi/Dürer/Kepler Weingarten principal-curvature copperplate engraving, quasicrystals, stained-glass mosaics, 3D origami, and traditional printmaking.
 
 - 🌐 **Live Interactive Web Gallery (GitHub Pages)**: **[https://jdxyw.github.io/generativeart/](https://jdxyw.github.io/generativeart/)**
 - 🖼️ **Full Code & Image Gallery (`gallery.md`)**: **[./gallery.md](./gallery.md)**
@@ -15,27 +15,27 @@
 
 ## Featured Gallery Highlights
 
-> Browse all **180 artworks**, full `Go` source snippets, and rendered previews in **[`gallery.md`](./gallery.md)** or on the **[Interactive GitHub Pages Gallery](https://jdxyw.github.io/generativeart/)**.
+> Browse all **184 artworks**, full `Go` source snippets, and rendered previews in **[`gallery.md`](./gallery.md)** or on the **[Interactive GitHub Pages Gallery](https://jdxyw.github.io/generativeart/)**.
 
-| [Constructivist Loom](./gallery.md#constructivist-loom) | [Constructivist Eclipse](./gallery.md#constructivist-eclipse) | [Constructivist Origami](./gallery.md#constructivist-origami) | [Palette Knife Impasto](./gallery.md#palette-knife-impasto) |
+| [Impasto Lotus Bloom](./gallery.md#impasto-lotus-bloom) | [Impasto Alpine Crest](./gallery.md#impasto-alpine-crest) | [Impasto Phoenix Plume](./gallery.md#impasto-phoenix-plume) | [Kumiko Lantern](./gallery.md#kumiko-lantern) |
 | :---: | :---: | :---: | :---: |
+| ![Impasto Lotus Bloom](images/impastolotusbloom.png) | ![Impasto Alpine Crest](images/impastoalpinecrest.png) | ![Impasto Phoenix Plume](images/impastophoenixplume.png) | ![Kumiko Lantern](images/kumikolantern.png) |
+| **[Constructivist Loom](./gallery.md#constructivist-loom)** | **[Constructivist Eclipse](./gallery.md#constructivist-eclipse)** | **[Constructivist Origami](./gallery.md#constructivist-origami)** | **[Palette Knife Impasto](./gallery.md#palette-knife-impasto)** |
 | ![Constructivist Loom](images/constructivistloom.png) | ![Constructivist Eclipse](images/constructivisteclipse.png) | ![Constructivist Origami](images/constructivistorigami.png) | ![Palette Knife Impasto](images/paletteknifeimpasto.png) |
 | **[Pointillist Landscape](./gallery.md#pointillist-landscape)** | **[Kintsugi Geode](./gallery.md#kintsugi-geode)** | **[Kagome Silk Weave](./gallery.md#kagome-silk-weave)** | **[Nautilus Chamber Scroll](./gallery.md#nautilus-chamber-scroll)** |
 | ![Pointillist Landscape](images/pointillistlandscape.png) | ![Kintsugi Geode](images/kintsugigeode.png) | ![Kagome Silk Weave](images/kagomesilkweave.png) | ![Nautilus Chamber Scroll](images/nautiluschamberscroll.png) |
-| **[Perlin Yin Yang Vortex](./gallery.md#perlin-yin-yang-vortex)** | **[Perlin Shanshui Scroll](./gallery.md#perlin-shanshui-scroll)** | **[Perlin Canyon Arch](./gallery.md#perlin-canyon-arch)** | **[Perlin Brocade Fan](./gallery.md#perlin-brocade-fan)** |
-| ![Perlin Yin Yang Vortex](images/perlinyinyangvortex.png) | ![Perlin Shanshui Scroll](images/perlinshanshuiscroll.png) | ![Perlin Canyon Arch](images/perlincanyonarch.png) | ![Perlin Brocade Fan](images/perlinbrocadefan.png) |
 
-👉 **[View All 180 Artworks & Code Examples in `gallery.md` →](./gallery.md)**
+👉 **[View All 184 Artworks & Code Examples in `gallery.md` →](./gallery.md)**
 
 ### 🎞️ Seamless 600×600 HD Looping Animations (`DrawTimelapseFrames` + `ToGIF`)
 
-| Constructivist Loom (`constructivistloom`) | Constructivist Eclipse (`constructivisteclipse`) | Constructivist Grid (`constructivistorigami`) | Palette-Knife Impasto (`paletteknifeimpasto`) |
+| Impasto Lotus (`impastolotusbloom`) | Impasto Alpine (`impastoalpinecrest`) | Impasto Phoenix (`impastophoenixplume`) | Japanese Kumiko (`kumikolantern`) |
 | :---: | :---: | :---: | :---: |
+| ![Impasto Lotus Bloom Loop](images/impastolotusbloom_loop.gif) | ![Impasto Alpine Crest Loop](images/impastoalpinecrest_loop.gif) | ![Impasto Phoenix Plume Loop](images/impastophoenixplume_loop.gif) | ![Kumiko Lantern Loop](images/kumikolantern_loop.gif) |
+| **Constructivist Loom (`constructivistloom`)** | **Constructivist Eclipse (`constructivisteclipse`)** | **Constructivist Grid (`constructivistorigami`)** | **Palette-Knife Impasto (`paletteknifeimpasto`)** |
 | ![Constructivist Loom Loop](images/constructivistloom_loop.gif) | ![Constructivist Eclipse Loop](images/constructivisteclipse_loop.gif) | ![Constructivist Origami Loop](images/constructivistorigami_loop.gif) | ![Palette Knife Impasto Loop](images/paletteknifeimpasto_loop.gif) |
 | **Arabesque Pointillism (`pointillistlandscape`)** | **Kintsugi Geode (`kintsugigeode`)** | **Kagome Silk Weave (`kagomesilkweave`)** | **Nautilus Chambers (`nautiluschamberscroll`)** |
 | ![Pointillist Landscape Loop](images/pointillistlandscape_loop.gif) | ![Kintsugi Geode Loop](images/kintsugigeode_loop.gif) | ![Kagome Silk Weave Loop](images/kagomesilkweave_loop.gif) | ![Nautilus Chamber Scroll Loop](images/nautiluschamberscroll_loop.gif) |
-| **Perlin Taiji Scroll (`perlinyinyangvortex`)** | **Perlin Shanshui Canyon (`perlinshanshuiscroll`)** | **Perlin Canyon Arch (`perlincanyonarch`)** | **Perlin Brocade Fan (`perlinbrocadefan`)** |
-| ![Perlin Yin Yang Vortex Loop](images/perlinyinyangvortex_loop.gif) | ![Perlin Shanshui Scroll Loop](images/perlinshanshuiscroll_loop.gif) | ![Perlin Canyon Arch Loop](images/perlincanyonarch_loop.gif) | ![Perlin Brocade Fan Loop](images/perlinbrocadefan_loop.gif) |
 | **Murano Glass Nautilus (`muranoglassnautilus`)** | **Haeckel Radiolaria (`haeckelradiolaria`)** | **Relativistic Lens (`relativisticlens`)** | **Weingarten Torus Knot (`weingartentorusknot`)** |
 | ![Murano Glass Nautilus Loop](images/muranoglassnautilus_loop.gif) | ![Haeckel Radiolaria Loop](images/haeckelradiolaria_loop.gif) | ![Relativistic Lens Loop](images/relativisticlens_loop.gif) | ![Weingarten Torus Knot Loop](images/weingartentorusknot_loop.gif) |
 
@@ -232,9 +232,15 @@ _ = poster.ToPNG("poster_dunhuang.png")
 
 ## Supported Art Types & Constructors
 
-All 180 generators implement `generativeart.Engine` under package `github.com/jdxyw/generativeart/arts` (see [gallery.md](./gallery.md) for visual examples and [docs/doc.md](./docs/doc.md) for parameter details):
+All 184 generators implement `generativeart.Engine` under package `github.com/jdxyw/generativeart/arts` (see [gallery.md](./gallery.md) for visual examples and [docs/doc.md](./docs/doc.md) for parameter details):
 
 ```go
+// Wave 36: 3D Flat-Chisel Oil Impasto Trio & Japanese Kumiko Hinoki Lattice Quartet (ImpastoLotusBloom, ImpastoAlpineCrest, ImpastoPhoenixPlume, KumikoLantern)
+NewImpastoLotusBloom(slabs, petals int, spiralCurl float64)
+NewImpastoAlpineCrest(slabs, ridgeFolds int, ridgeAmp float64)
+NewImpastoPhoenixPlume(slabs, plumeArcs int, wingSpan float64)
+NewKumikoLantern(cellScale, tiers int, ribWidth float64)
+
 // Wave 35: Generative Constructivist Trio (ConstructivistLoom, ConstructivistEclipse, ConstructivistOrigami)
 NewConstructivistLoom(tracks, subBands int, arcScale float64)
 NewConstructivistEclipse(discs, faultLines int, shearAmp float64)

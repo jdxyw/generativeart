@@ -126,6 +126,10 @@ func TestMosaicFamilyGenerators(t *testing.T) {
 		{"ConstructivistLoom", NewConstructivistLoom(14, 5, 1.0)},
 		{"ConstructivistEclipse", NewConstructivistEclipse(7, 5, 1.0)},
 		{"ConstructivistOrigami", NewConstructivistOrigami(4, 6, 1.0)},
+		{"KumikoLantern", NewKumikoLantern(7, 4, 1.0)},
+		{"ImpastoLotusBloom", NewImpastoLotusBloom(1200, 10, 1.35)},
+		{"ImpastoAlpineCrest", NewImpastoAlpineCrest(1200, 5, 1.25)},
+		{"ImpastoPhoenixPlume", NewImpastoPhoenixPlume(1200, 8, 1.35)},
 	}
 
 	for _, tc := range cases {
@@ -176,3 +180,43 @@ func TestCuratedPaletteLibraryAndSwitching(t *testing.T) {
 		t.Fatalf("expected ruyao and urushi palettes to produce distinct renders, diffPixels=%d", diffPixels)
 	}
 }
+
+func TestWave36SeamlessLoopPeriodicity(t *testing.T) {
+	anims := []struct {
+		name string
+		eng  generativeart.AnimatedEngine
+	}{
+		{"KumikoLantern", NewKumikoLantern(7, 4, 1.0)},
+		{"ImpastoLotusBloom", NewImpastoLotusBloom(1200, 10, 1.35)},
+		{"ImpastoAlpineCrest", NewImpastoAlpineCrest(1200, 5, 1.25)},
+		{"ImpastoPhoenixPlume", NewImpastoPhoenixPlume(1200, 8, 1.35)},
+	}
+	for _, tc := range anims {
+		t.Run(tc.name, func(t *testing.T) {
+			c0 := generativeart.NewCanva(120, 120)
+			c0.SetSeed(20263602)
+			c0.FillBackground()
+			tc.eng.GenerativeFrame(c0, 0, 20, 0.0)
+
+			c1 := generativeart.NewCanva(120, 120)
+			c1.SetSeed(20263602)
+			c1.FillBackground()
+			tc.eng.GenerativeFrame(c1, 20, 20, 1.0)
+
+			img0, img1 := c0.Img(), c1.Img()
+			diff := 0
+			for y := 0; y < 120; y++ {
+				for x := 0; x < 120; x++ {
+					p0, p1 := img0.RGBAAt(x, y), img1.RGBAAt(x, y)
+					if p0 != p1 {
+						diff++
+					}
+				}
+			}
+			if diff != 0 {
+				t.Fatalf("%s is not seamlessly periodic between phase=0.0 and phase=1.0: %d pixels differ", tc.name, diff)
+			}
+		})
+	}
+}
+
