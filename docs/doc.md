@@ -2872,24 +2872,20 @@ kl := arts.NewKumikoLantern(7, 4, 1.0)
 
 ![](../images/kumikolantern.png)
 
+## Kinetic Moire Loom
 
+`Kinetic Moire Loom` synthesizes a Carlos Cruz-Diez, Jesús Rafael Soto, and Victor Vasarely inspired Op-Kinetic Physichromie louver relief (`欧普与动力抽象艺术：三维棱镜百叶色散、波浪相位干涉与悬停几何体`) where 54 3D dual-bevel prismatic louvers undergo lateral phase jumps, beveled boundary terminations, and complementary Oklab bevel-color inversions across 5 suspended geometric zones.
 
+### parameters
 
+- louvers: Number of 3D dual-bevel prismatic louver fins across the canvas (default `54`).
+- shapes: Number of suspended geometric phase-refraction zones (default `5`).
+- phaseShift: Lateral phase refraction and wave amplitude multiplier (default `1.0`).
 
+```go
+kml := arts.NewKineticMoireLoom(54, 5, 1.0)
+```
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![](../images/kineticmoireloom.png)
 
 

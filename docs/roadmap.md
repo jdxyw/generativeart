@@ -497,8 +497,6 @@ A comprehensive technical audit across `generativeart.go`, `platform.go`, `poste
     - Added `ConstructivistLoom` (multi-lane U-bend and diagonal stadium ribbon tracks weaving in 3D shadow-box depth around 4 recessed concentric drum hubs), `ConstructivistEclipse` (7 eccentric multi-ring discs sliced and tangentially sheared across 5 diagonal tectonic fault lines with 45° parity-rotated micro-ribs), and `ConstructivistOrigami` ($-18^\circ$ tilted golden-ratio subdivision of 24 architectural bays housing 3D recessed quarter-circle turbines, brise-soleil louver fins, eccentric bullseyes, and stepped chevrons).
 16. **Wave 36 3D Flat-Chisel Oil Impasto Trio & Japanese Kumiko Hinoki Lattice Quartet (184 Engines & 74 HD Loop GIFs)**:
     - Added `ImpastoLotusBloom` (4-sub-layer flat-chisel oil impasto of a clockwise golden stamen spiral core surrounded by 5 counter-spiraling ruby, amethyst, and peacock-teal lotus petal vortices), `ImpastoAlpineCrest` (co-rotating solar/twilight sky vortices meshing with a sweeping S-curve Azurite-and-Malachite alpine ridge jet stream and twin turquoise lagoon whirlpools), `ImpastoPhoenixPlume` (ascending golden spine jet coupled with two fiery crimson-gold phoenix wing vortices and two peacock-turquoise tail ocelli whirlpools), and `KumikoLantern` (3D Japanese Kumiko Hinoki & Jindai-Sugi woodwork screen with $D_6$ Asanoha hemp-leaf and Goma infill struts, a 12-petal Urushi sakura ring, an octagonal frame, and backlit Washi sunset paper).
-
-
-
-
+17. **Wave 37 Op-Kinetic Physichromie Loom (185 Engines & 75 HD Loop GIFs)**:
+    - Added `KineticMoireLoom` (Cruz-Diez, Soto & Vasarely inspired Op-Kinetic Physichromie relief of 54 3D dual-bevel prismatic louvers undergoing phase jumps, beveled boundary terminations, and complementary color inversions).
 

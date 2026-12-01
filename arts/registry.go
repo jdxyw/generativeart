@@ -507,6 +507,14 @@ func paramBool(p map[string]interface{}, key string, def bool) bool {
 }
 
 var registry = []ArtDescriptor{
+	// Wave 37: Op-Kinetic Moiré Loom
+	{
+		ID: "kineticmoireloom", StructName: "kineticMoireLoom", Category: "geom",
+		DefaultBG: color.RGBA{16, 22, 44, 255}, DefaultPal: "dunhuang",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewKineticMoireLoom(paramInt(p, "louvers", 54), paramInt(p, "shapes", 5), paramFloat(p, "phaseShift", 1.0))
+		},
+	},
 	// Wave 36: 3D Flat-Chisel Oil Impasto Trio & Japanese Kumiko Hinoki Lattice Quartet
 	{
 		ID: "impastolotusbloom", StructName: "impastoLotusBloom", Category: "media",

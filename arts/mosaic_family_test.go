@@ -130,6 +130,7 @@ func TestMosaicFamilyGenerators(t *testing.T) {
 		{"ImpastoLotusBloom", NewImpastoLotusBloom(1200, 10, 1.35)},
 		{"ImpastoAlpineCrest", NewImpastoAlpineCrest(1200, 5, 1.25)},
 		{"ImpastoPhoenixPlume", NewImpastoPhoenixPlume(1200, 8, 1.35)},
+		{"KineticMoireLoom", NewKineticMoireLoom(54, 5, 1.0)},
 	}
 
 	for _, tc := range cases {
@@ -190,6 +191,7 @@ func TestWave36SeamlessLoopPeriodicity(t *testing.T) {
 		{"ImpastoLotusBloom", NewImpastoLotusBloom(1200, 10, 1.35)},
 		{"ImpastoAlpineCrest", NewImpastoAlpineCrest(1200, 5, 1.25)},
 		{"ImpastoPhoenixPlume", NewImpastoPhoenixPlume(1200, 8, 1.35)},
+		{"KineticMoireLoom", NewKineticMoireLoom(54, 5, 1.0)},
 	}
 	for _, tc := range anims {
 		t.Run(tc.name, func(t *testing.T) {
