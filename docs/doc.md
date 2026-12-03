@@ -2888,4 +2888,101 @@ kml := arts.NewKineticMoireLoom(54, 5, 1.0)
 
 ![](../images/kineticmoireloom.png)
 
+## Bridget Riley Current
+
+`Bridget Riley Current` synthesizes a museum-grade Bridget Riley *Cataract / Current* inspired fractured Op-Art silkscreen print on warm cotton paper (`布里奇特·莱利欧普波浪丝网版画：断层正交折转、双极反转棱镜窗与四色套印`), layering diffeomorphic 5-ink serpentine waves with an inverted midnight-carbon diagonal prism corridor, twin 90° orthogonal optical portals, and a 3-ring ±45° refraction medallion.
+
+### parameters
+
+- bands: Base wave ribbon cadence across the silkscreen window (default `38`).
+- waves: Primary horizontal serpentine harmonic count (default `3`).
+- pinchAmp: Wave compression and phase-pinch amplitude multiplier (default `1.0`).
+
+```go
+brc := arts.NewBridgetRileyCurrent(38, 3, 1.0)
+```
+
+![](../images/bridgetrileycurrent.png)
+
+## OpArt Blaze Vortex
+
+`OpArt Blaze Vortex` synthesizes a museum-grade Bridget Riley *Blaze* inspired sawtooth chevron vortex silkscreen print on warm cotton rag paper (`布里奇特·莱利《炽焰》锯齿折线漩涡欧普丝网版画：手性反转棱镜与八角折转窗`), layering concentric $C^\infty$-beveled triangular-sawtooth *Blaze* chevron vortex rings with a $+38^\circ$ S-cut diagonal split-prism ribbon (inverted Carbon-Indigo ground, reversed chirality, $1.22\times$ even-harmonic tooth density), twin counter-diagonal tilted diamond refraction windows, and a central 2-tier stepped octagonal bullseye aperture.
+
+### parameters
+
+- rings: Base concentric sawtooth chevron ring cadence (default `24`).
+- teeth: Base angular sawtooth chevron tooth count per ring (default `18`).
+- twistAmp: Angular chevron sawtooth twist amplitude multiplier (default `1.0`).
+
+```go
+obv := arts.NewOpArtBlazeVortex(24, 18, 1.0)
+```
+
+![](../images/opartblazevortex.png)
+
+## OpArt Chevron Labyrinth
+
+`OpArt Chevron Labyrinth` synthesizes a museum-grade Bridget Riley *Movement in Squares* × Frank Stella *Protractor* inspired hyperbolic folding chevron silkscreen print on warm cotton rag paper (`欧普折纸山谷人字纹丝网版画：双曲折叠峡谷、量角器扇窗与双极反转方阵`), combining strictly diffeomorphic hyperbolic vertical-cleft herringbone chevrons with a stepped horizontal counter-chevron corridor on Midnight Carbon-Indigo ground, two opposing concentric protractor fan windows, and a central nested tilted rhombus sanctuary.
+
+### parameters
+
+- columns: Base vertical hyperbolic folding column count (default `18`).
+- chevrons: Base herringbone chevron cadence across the print (default `28`).
+- foldAmp: Hyperbolic valley compression and chevron slope multiplier (default `1.0`).
+
+```go
+ocl := arts.NewOpArtChevronLabyrinth(18, 28, 1.0)
+```
+
+![](../images/opartchevronlabyrinth.png)
+
+## Swiss Grid Interference
+
+`Swiss Grid Interference` synthesizes a Josef Müller-Brockmann × Julio Le Parc inspired multi-scale Truchet concentric arc Op-Art silkscreen print on warm cotton rag paper (`瑞士国际主义多尺度同心圆弧迷宫与双极折转窗丝网版画`), uniting $C^1$ tangent-continuous quarter-circle silkscreen labyrinths (where select high-energy cells subdivide into $2\times 2$ half-size sub-tiles with matched ring pitch) across an inverted midnight-carbon diagonal architectural ribbon bar, twin counter-positioned circular optical portals with inverted target cores, and a central nested stepped square monolith.
+
+### parameters
+
+- gridN: Base macro Truchet grid resolution across the silkscreen window (default `6`).
+- ringsPerTile: Concentric quarter-circle silkscreen bands per macro tile (default `5`).
+- phaseWarp: Harmonic ripple and phase modulation multiplier (default `1.0`).
+
+```go
+sgi := arts.NewSwissGridInterference(6, 5, 1.0)
+```
+
+![](../images/swissgridinterference.png)
+
+## Escher Impossible Ribbon
+
+`Escher Impossible Ribbon` synthesizes an M.C. Escher × Oscar Reutersvärd × Frank Stella inspired $60^\circ$ isometric rhombille tumbling-block and impossible-beam Op-Art silkscreen print on warm cotton rag paper (`埃舍尔等轴测不可能折带与三轴条纹丝网版画：六角折转窗与双极立方迷宫`), partitioning an isometric lattice into Top, Left, and Right cube/beam faces filled with continuous 3-axis ($0^\circ, +60^\circ, -60^\circ$) silkscreen stripes that wrap seamlessly around 3D isometric corners across a diagonal concave-well corridor, twin hexagonal optical portals, and a central 2-tier hexagonal star medallion.
+
+### parameters
+
+- cells: Isometric rhombille lattice frequency across the silkscreen window (default `7`).
+- stripes: Parallel Op-Art silkscreen stripe cycles per isometric rhomb face (default `5`).
+- warpAmp: Isometric corner bevel and phase modulation multiplier (default `1.0`).
+
+```go
+eir := arts.NewEscherImpossibleRibbon(7, 5, 1.0)
+```
+
+![](../images/escherimpossibleribbon.png)
+
+## Hyperbolic Moire Fan
+
+`Hyperbolic Moire Fan` synthesizes a Jesús Rafael Soto × Julio Le Parc × Risograph translucent overprint multi-fan optical Moiré interference print on warm cotton rag paper (`多源光学莫尔干涉扇与孔版叠印丝网版画：双曲干涉波纹与阶梯反色棱镜`), superposing eccentric concentric and radial-fan Risograph line screens (Carbon-Indigo, Electric Kingfisher Teal, Vermilion Silkscreen Red, and Luminous Solar Ochre Gold) across a stepped vertical polarity-inversion monolith, twin $\pi$-phase-shifted circular lenses, and a central nested diamond angular-Moiré aperture.
+
+### parameters
+
+- rings: Base concentric carrier ring cadence per eccentric source (default `34`).
+- rays: Base angular fan spoke cadence (default `48`).
+- beatShift: Eccentric wave-source separation and Moiré beat multiplier (default `1.0`).
+
+```go
+hmf := arts.NewHyperbolicMoireFan(34, 48, 1.0)
+```
+
+![](../images/hyperbolicmoirefan.png)
+
+
 

@@ -131,6 +131,12 @@ func TestMosaicFamilyGenerators(t *testing.T) {
 		{"ImpastoAlpineCrest", NewImpastoAlpineCrest(1200, 5, 1.25)},
 		{"ImpastoPhoenixPlume", NewImpastoPhoenixPlume(1200, 8, 1.35)},
 		{"KineticMoireLoom", NewKineticMoireLoom(54, 5, 1.0)},
+		{"BridgetRileyCurrent", NewBridgetRileyCurrent(38, 3, 1.0)},
+		{"OpArtBlazeVortex", NewOpArtBlazeVortex(24, 18, 1.0)},
+		{"OpArtChevronLabyrinth", NewOpArtChevronLabyrinth(18, 28, 1.0)},
+		{"SwissGridInterference", NewSwissGridInterference(6, 5, 1.0)},
+		{"EscherImpossibleRibbon", NewEscherImpossibleRibbon(7, 5, 1.0)},
+		{"HyperbolicMoireFan", NewHyperbolicMoireFan(34, 48, 1.0)},
 	}
 
 	for _, tc := range cases {
@@ -192,6 +198,12 @@ func TestWave36SeamlessLoopPeriodicity(t *testing.T) {
 		{"ImpastoAlpineCrest", NewImpastoAlpineCrest(1200, 5, 1.25)},
 		{"ImpastoPhoenixPlume", NewImpastoPhoenixPlume(1200, 8, 1.35)},
 		{"KineticMoireLoom", NewKineticMoireLoom(54, 5, 1.0)},
+		{"BridgetRileyCurrent", NewBridgetRileyCurrent(38, 3, 1.0)},
+		{"OpArtBlazeVortex", NewOpArtBlazeVortex(24, 18, 1.0)},
+		{"OpArtChevronLabyrinth", NewOpArtChevronLabyrinth(18, 28, 1.0)},
+		{"SwissGridInterference", NewSwissGridInterference(6, 5, 1.0)},
+		{"EscherImpossibleRibbon", NewEscherImpossibleRibbon(7, 5, 1.0)},
+		{"HyperbolicMoireFan", NewHyperbolicMoireFan(34, 48, 1.0)},
 	}
 	for _, tc := range anims {
 		t.Run(tc.name, func(t *testing.T) {

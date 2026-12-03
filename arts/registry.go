@@ -507,6 +507,50 @@ func paramBool(p map[string]interface{}, key string, def bool) bool {
 }
 
 var registry = []ArtDescriptor{
+	// Wave 39: Modernist Op-Art Silkscreen Trio (Swiss Grid Interference, Escher Impossible Ribbon & Hyperbolic Moiré Fan)
+	{
+		ID: "swissgridinterference", StructName: "swissGridInterference", Category: "geom",
+		DefaultBG: color.RGBA{245, 239, 226, 255}, DefaultPal: "dunhuang",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewSwissGridInterference(paramInt(p, "gridN", 6), paramInt(p, "ringsPerTile", 5), paramFloat(p, "phaseWarp", 1.0))
+		},
+	},
+	{
+		ID: "escherimpossibleribbon", StructName: "escherImpossibleRibbon", Category: "geom",
+		DefaultBG: color.RGBA{245, 239, 226, 255}, DefaultPal: "dunhuang",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewEscherImpossibleRibbon(paramInt(p, "cells", 7), paramInt(p, "stripes", 5), paramFloat(p, "warpAmp", 1.0))
+		},
+	},
+	{
+		ID: "hyperbolicmoirefan", StructName: "hyperbolicMoireFan", Category: "geom",
+		DefaultBG: color.RGBA{245, 239, 226, 255}, DefaultPal: "dunhuang",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewHyperbolicMoireFan(paramInt(p, "rings", 34), paramInt(p, "rays", 48), paramFloat(p, "beatShift", 1.0))
+		},
+	},
+	// Wave 38: Bridget Riley Op-Art Silkscreen Trio (Fractured Silkscreen Current, Blaze Sawtooth Vortex & Hyperbolic Chevron Labyrinth)
+	{
+		ID: "bridgetrileycurrent", StructName: "bridgetRileyCurrent", Category: "geom",
+		DefaultBG: color.RGBA{245, 239, 226, 255}, DefaultPal: "dunhuang",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewBridgetRileyCurrent(paramInt(p, "bands", 38), paramInt(p, "waves", 3), paramFloat(p, "pinchAmp", 1.0))
+		},
+	},
+	{
+		ID: "opartblazevortex", StructName: "opArtBlazeVortex", Category: "geom",
+		DefaultBG: color.RGBA{245, 239, 226, 255}, DefaultPal: "dunhuang",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewOpArtBlazeVortex(paramInt(p, "rings", 24), paramInt(p, "teeth", 18), paramFloat(p, "twistAmp", 1.0))
+		},
+	},
+	{
+		ID: "opartchevronlabyrinth", StructName: "opArtChevronLabyrinth", Category: "geom",
+		DefaultBG: color.RGBA{245, 239, 226, 255}, DefaultPal: "dunhuang",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewOpArtChevronLabyrinth(paramInt(p, "columns", 18), paramInt(p, "chevrons", 28), paramFloat(p, "foldAmp", 1.0))
+		},
+	},
 	// Wave 37: Op-Kinetic Moiré Loom
 	{
 		ID: "kineticmoireloom", StructName: "kineticMoireLoom", Category: "geom",
