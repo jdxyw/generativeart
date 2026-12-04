@@ -507,6 +507,28 @@ func paramBool(p map[string]interface{}, key string, def bool) bool {
 }
 
 var registry = []ArtDescriptor{
+	// Wave 40: Three-Worlds Trio (Coral Meander Lithograph, Klee Gouache Mosaic Blocks & Attractor Silk Caustics)
+	{
+		ID: "coralmeanderlitho", StructName: "coralMeanderLitho", Category: "bio",
+		DefaultBG: color.RGBA{246, 239, 226, 255}, DefaultPal: "ukiyoe",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewCoralMeanderLitho(paramInt(p, "scale", 11), paramInt(p, "levels", 5), paramFloat(p, "warpAmp", 1.0))
+		},
+	},
+	{
+		ID: "kleemosaicblocks", StructName: "kleeMosaicBlocks", Category: "media",
+		DefaultBG: color.RGBA{234, 224, 206, 255}, DefaultPal: "canyon",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewKleeMosaicBlocks(paramInt(p, "subdivisions", 6), paramInt(p, "archDensity", 4), paramFloat(p, "patina", 1.0))
+		},
+	},
+	{
+		ID: "attractorsilkcaustics", StructName: "attractorSilkCaustics", Category: "chaos",
+		DefaultBG: color.RGBA{4, 7, 18, 255}, DefaultPal: "biolum",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewAttractorSilkCaustics(paramInt(p, "samples", 1800000), paramInt(p, "folds", 4), paramFloat(p, "exposure", 1.0))
+		},
+	},
 	// Wave 39: Modernist Op-Art Silkscreen Trio (Swiss Grid Interference, Escher Impossible Ribbon & Hyperbolic Moiré Fan)
 	{
 		ID: "swissgridinterference", StructName: "swissGridInterference", Category: "geom",

@@ -8,15 +8,18 @@ This gallery contains standalone `Go` usage examples and rendered outputs for `g
 
 ## 🎞️ Seamless 600×600 HD Looping GIF Animations (`DrawTimelapseFrames` + `ToGIF`)
 
-| Swiss Grid Interference (`swissgridinterference`) | Escher Impossible Ribbon (`escherimpossibleribbon`) | Hyperbolic Moiré Fan (`hyperbolicmoirefan`) | Bridget Riley Current (`bridgetrileycurrent`) |
+| Coral Meander Litho (`coralmeanderlitho`) | Klee Mosaic Blocks (`kleemosaicblocks`) | Attractor Silk Caustics (`attractorsilkcaustics`) | Swiss Grid Interference (`swissgridinterference`) |
 | :---: | :---: | :---: | :---: |
-| ![Swiss Grid Interference Loop](images/swissgridinterference_loop.gif) | ![Escher Impossible Ribbon Loop](images/escherimpossibleribbon_loop.gif) | ![Hyperbolic Moire Fan Loop](images/hyperbolicmoirefan_loop.gif) | ![Bridget Riley Current Loop](images/bridgetrileycurrent_loop.gif) |
-| **OpArt Blaze Vortex (`opartblazevortex`)** | **OpArt Chevron Labyrinth (`opartchevronlabyrinth`)** | **Op-Kinetic Loom (`kineticmoireloom`)** | **Impasto Lotus (`impastolotusbloom`)** |
-| ![OpArt Blaze Vortex Loop](images/opartblazevortex_loop.gif) | ![OpArt Chevron Labyrinth Loop](images/opartchevronlabyrinth_loop.gif) | ![Kinetic Moire Loom Loop](images/kineticmoireloom_loop.gif) | ![Impasto Lotus Bloom Loop](images/impastolotusbloom_loop.gif) |
-| **Impasto Alpine (`impastoalpinecrest`)** | **Impasto Phoenix (`impastophoenixplume`)** | **Japanese Kumiko (`kumikolantern`)** | **Constructivist Loom (`constructivistloom`)** |
-| ![Impasto Alpine Crest Loop](images/impastoalpinecrest_loop.gif) | ![Impasto Phoenix Plume Loop](images/impastophoenixplume_loop.gif) | ![Kumiko Lantern Loop](images/kumikolantern_loop.gif) | ![Constructivist Loom Loop](images/constructivistloom_loop.gif) |
+| ![Coral Meander Litho Loop](images/coralmeanderlitho_loop.gif) | ![Klee Mosaic Blocks Loop](images/kleemosaicblocks_loop.gif) | ![Attractor Silk Caustics Loop](images/attractorsilkcaustics_loop.gif) | ![Swiss Grid Interference Loop](images/swissgridinterference_loop.gif) |
+| **Escher Impossible Ribbon (`escherimpossibleribbon`)** | **Hyperbolic Moiré Fan (`hyperbolicmoirefan`)** | **Bridget Riley Current (`bridgetrileycurrent`)** | **OpArt Blaze Vortex (`opartblazevortex`)** |
+| ![Escher Impossible Ribbon Loop](images/escherimpossibleribbon_loop.gif) | ![Hyperbolic Moire Fan Loop](images/hyperbolicmoirefan_loop.gif) | ![Bridget Riley Current Loop](images/bridgetrileycurrent_loop.gif) | ![OpArt Blaze Vortex Loop](images/opartblazevortex_loop.gif) |
+| **OpArt Chevron Labyrinth (`opartchevronlabyrinth`)** | **Op-Kinetic Loom (`kineticmoireloom`)** | **Impasto Lotus (`impastolotusbloom`)** | **Japanese Kumiko (`kumikolantern`)** |
+| ![OpArt Chevron Labyrinth Loop](images/opartchevronlabyrinth_loop.gif) | ![Kinetic Moire Loom Loop](images/kineticmoireloom_loop.gif) | ![Impasto Lotus Bloom Loop](images/impastolotusbloom_loop.gif) | ![Kumiko Lantern Loop](images/kumikolantern_loop.gif) |
 
 ```bash
+go run ./cmd/genart render -art coralmeanderlitho        -w 600 -h 600 -frames 20 -delay 7  -out images/coralmeanderlitho_loop.gif
+go run ./cmd/genart render -art kleemosaicblocks         -w 600 -h 600 -frames 20 -delay 7  -out images/kleemosaicblocks_loop.gif
+go run ./cmd/genart render -art attractorsilkcaustics    -w 600 -h 600 -frames 20 -delay 7  -out images/attractorsilkcaustics_loop.gif
 go run ./cmd/genart render -art swissgridinterference    -w 600 -h 600 -frames 20 -delay 7  -out images/swissgridinterference_loop.gif
 go run ./cmd/genart render -art escherimpossibleribbon   -w 600 -h 600 -frames 20 -delay 7  -out images/escherimpossibleribbon_loop.gif
 go run ./cmd/genart render -art hyperbolicmoirefan       -w 600 -h 600 -frames 20 -delay 7  -out images/hyperbolicmoirefan_loop.gif
@@ -120,6 +123,10 @@ go run ./cmd/genart poster -art voronoicrystal -grid 2x2 -panel 360 -theme light
 
 ## Table of Contents
 
+- [Wave 40: Three-Worlds Exploration Trio — Organic Turing-Coral Mokuhanga Lithograph, Paul Klee Tunisian Gouache Mosaic Blocks & 64-Bit HDR Attractor Silk Caustics](#wave-40-three-worlds-exploration-trio--organic-turing-coral-mokuhanga-lithograph-paul-klee-tunisian-gouache-mosaic-blocks--64-bit-hdr-attractor-silk-caustics)
+  - [Coral Meander Litho](#coral-meander-litho)
+  - [Klee Mosaic Blocks](#klee-mosaic-blocks)
+  - [Attractor Silk Caustics](#attractor-silk-caustics)
 - [Wave 39: Modernist Op-Art Silkscreen Trio — Swiss Multi-Scale Truchet Concentric Arc Labyrinth, Escher Isometric Impossible-Beam & Risograph Multi-Fan Optical Moiré](#wave-39-modernist-op-art-silkscreen-trio--swiss-multi-scale-truchet-concentric-arc-labyrinth-escher-isometric-impossible-beam--risograph-multi-fan-optical-moiré)
   - [Swiss Grid Interference](#swiss-grid-interference)
   - [Escher Impossible Ribbon](#escher-impossible-ribbon)
@@ -343,6 +350,88 @@ go run ./cmd/genart poster -art voronoicrystal -grid 2x2 -panel 360 -theme light
   - [Silk Sky](#silk-sky)
   - [Circle Move](#circle-move)
   - [Random Circle](#random-circle)
+
+---
+
+## Wave 40: Three-Worlds Exploration Trio — Organic Turing-Coral Mokuhanga Lithograph, Paul Klee Tunisian Gouache Mosaic Blocks & 64-Bit HDR Attractor Silk Caustics
+
+### Coral Meander Litho
+
+```go
+package main
+
+import (
+	"image/color"
+
+	"github.com/jdxyw/generativeart"
+	"github.com/jdxyw/generativeart/arts"
+	"github.com/jdxyw/generativeart/common"
+)
+
+func main() {
+	c := generativeart.NewCanva(600, 600)
+	c.SetSeed(20264109)
+	c.SetBackground(color.RGBA{R: 246, G: 239, B: 226, A: 255})
+	c.FillBackground()
+	c.SetColorSchema(common.UkiyoE)
+	c.Draw(arts.NewCoralMeanderLitho(11, 5, 1.0))
+	c.ToPNG("coralmeanderlitho.png")
+}
+```
+
+![Coral Meander Litho](images/coralmeanderlitho.png)
+
+### Klee Mosaic Blocks
+
+```go
+package main
+
+import (
+	"image/color"
+
+	"github.com/jdxyw/generativeart"
+	"github.com/jdxyw/generativeart/arts"
+	"github.com/jdxyw/generativeart/common"
+)
+
+func main() {
+	c := generativeart.NewCanva(600, 600)
+	c.SetSeed(20264201)
+	c.SetBackground(color.RGBA{R: 234, G: 224, B: 206, A: 255})
+	c.FillBackground()
+	c.SetColorSchema(common.Canyon)
+	c.Draw(arts.NewKleeMosaicBlocks(6, 4, 1.0))
+	c.ToPNG("kleemosaicblocks.png")
+}
+```
+
+![Klee Mosaic Blocks](images/kleemosaicblocks.png)
+
+### Attractor Silk Caustics
+
+```go
+package main
+
+import (
+	"image/color"
+
+	"github.com/jdxyw/generativeart"
+	"github.com/jdxyw/generativeart/arts"
+	"github.com/jdxyw/generativeart/common"
+)
+
+func main() {
+	c := generativeart.NewCanva(600, 600)
+	c.SetSeed(20264101)
+	c.SetBackground(color.RGBA{R: 4, G: 7, B: 18, A: 255})
+	c.FillBackground()
+	c.SetColorSchema(common.Biolum)
+	c.Draw(arts.NewAttractorSilkCaustics(1800000, 4, 1.0))
+	c.ToPNG("attractorsilkcaustics.png")
+}
+```
+
+![Attractor Silk Caustics](images/attractorsilkcaustics.png)
 
 ---
 

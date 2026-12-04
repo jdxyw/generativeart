@@ -2984,5 +2984,54 @@ hmf := arts.NewHyperbolicMoireFan(34, 48, 1.0)
 
 ![](../images/hyperbolicmoirefan.png)
 
+## Coral Meander Litho
+
+`Coral Meander Litho` synthesizes an organic biological Turing-coral morphogenesis and 5-plate Japanese Mokuhanga multi-block woodcut/lithograph print on warm antique Kozō paper (`有机图灵珊瑚迷宫木版石版画：苔藓翡翠、赤陶珊瑚与宣纸等高版印`), evaluating an exact periodic anisotropic Turing ring-spectrum wave superposition on a 2-stage divergence-free curl-warped plane with analytical 2D Euclidean pixel-distance contour carving across Deep Pine-Charcoal, Lush Forest-Teal, Moss Emerald, Celadon-Sage, Terracotta-Coral, and Burnished Gold plates.
+
+### parameters
+
+- scale: Turing coral carrier wavelength scale across the print window (default `11`).
+- levels: Number of terraced woodblock contour strata (default `5`).
+- warpAmp: Two-stage divergence-free curl advection amplitude multiplier (default `1.0`).
+
+```go
+cml := arts.NewCoralMeanderLitho(11, 5, 1.0)
+```
+
+![](../images/coralmeanderlitho.png)
+
+## Klee Mosaic Blocks
+
+`Klee Mosaic Blocks` synthesizes a Paul Klee *Castle and Sun* (1928), *Southern Tunisian Gardens* (1919), and *Polyphony* (1932) inspired gouache architectural mosaic (`保罗·克利水粉建筑色块马赛克：突尼斯花园、暖陶拱门与纸面颜料晕染`), partitioning raw linen canvas via a golden-ratio and asymmetric architectural BSP tree into pitched temple gables, Tunisian vaulted arches, stepped ziggurat battlements, and an upper-third Vermilion-Gold solar disc with hand-wobbled gouache edges, capillary pigment pooling, and directional brush washes.
+
+### parameters
+
+- subdivisions: Recursive golden-ratio architectural BSP subdivision depth (default `6`).
+- archDensity: Density of interior architectural motifs such as arches, gables, and battlements (default `4`).
+- patina: Gouache edge pooling, directional brush wash, and raw-linen weave intensity multiplier (default `1.0`).
+
+```go
+kmb := arts.NewKleeMosaicBlocks(6, 4, 1.0)
+```
+
+![](../images/kleemosaicblocks.png)
+
+## Attractor Silk Caustics
+
+`Attractor Silk Caustics` synthesizes a 64-bit linear HDR long-exposure gossamer silk-light and chaotic caustic fold sculpture (`64位线性高动态长曝光丝绸光影吸引子与焦散雕塑`), projecting two interwoven 3D parametric Clifford-Gumowski-Mira harmonic silk manifolds with perspective depth-of-field sub-pixel bilinear splatting into a 64-bit float HDR accumulation buffer to produce razor-sharp optical caustic fold ridges, translucent bioluminescent sapphire/cyan/amber-gold organza veils, separable HDR atmospheric bloom, and log-density ACES filmic tone mapping over a velvet midnight-obsidian dark-room void.
+
+### parameters
+
+- samples: Total parametric manifold surface samples accumulated in 64-bit HDR space (default `1800000`).
+- folds: Harmonic fold symmetry order of the coupled 3D attractor manifolds (default `4`).
+- exposure: Linear HDR exposure and caustic radiance multiplier before ACES tone mapping (default `1.0`).
+
+```go
+asc := arts.NewAttractorSilkCaustics(1800000, 4, 1.0)
+```
+
+![](../images/attractorsilkcaustics.png)
+
+
 
 

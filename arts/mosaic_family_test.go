@@ -137,6 +137,9 @@ func TestMosaicFamilyGenerators(t *testing.T) {
 		{"SwissGridInterference", NewSwissGridInterference(6, 5, 1.0)},
 		{"EscherImpossibleRibbon", NewEscherImpossibleRibbon(7, 5, 1.0)},
 		{"HyperbolicMoireFan", NewHyperbolicMoireFan(34, 48, 1.0)},
+		{"CoralMeanderLitho", NewCoralMeanderLitho(11, 5, 1.0)},
+		{"KleeMosaicBlocks", NewKleeMosaicBlocks(6, 4, 1.0)},
+		{"AttractorSilkCaustics", NewAttractorSilkCaustics(180000, 4, 1.0)},
 	}
 
 	for _, tc := range cases {
@@ -204,6 +207,9 @@ func TestWave36SeamlessLoopPeriodicity(t *testing.T) {
 		{"SwissGridInterference", NewSwissGridInterference(6, 5, 1.0)},
 		{"EscherImpossibleRibbon", NewEscherImpossibleRibbon(7, 5, 1.0)},
 		{"HyperbolicMoireFan", NewHyperbolicMoireFan(34, 48, 1.0)},
+		{"CoralMeanderLitho", NewCoralMeanderLitho(11, 5, 1.0)},
+		{"KleeMosaicBlocks", NewKleeMosaicBlocks(6, 4, 1.0)},
+		{"AttractorSilkCaustics", NewAttractorSilkCaustics(180000, 4, 1.0)},
 	}
 	for _, tc := range anims {
 		t.Run(tc.name, func(t *testing.T) {
