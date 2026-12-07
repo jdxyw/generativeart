@@ -4,7 +4,7 @@
 [![Go Report Card](https://goreportcard.com/badge/github.com/jdxyw/generativeart)](https://goreportcard.com/report/github.com/jdxyw/generativeart)
 [![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/jdxyw/generativeart/master/LICENSE)
 
-`generativeart` is a pure-`Go` generative art engine and algorithm collection supporting **194 generative art types** across Organic Turing-Coral Mokuhanga Lithography, Paul Klee Tunisian Gouache Mosaics & 64-Bit HDR Chaotic Silk Caustics (`CoralMeanderLitho`, `KleeMosaicBlocks`, `AttractorSilkCaustics`), Op-Art Silkscreen & Op-Kinetic Abstraction (`SwissGridInterference`, `EscherImpossibleRibbon`, `HyperbolicMoireFan`, `BridgetRileyCurrent`, `OpArtBlazeVortex`, `OpArtChevronLabyrinth`, `KineticMoireLoom`), 3D 4-sub-layer flat-chisel & palette-knife oil impasto (`PaletteKnifeImpasto`, `ImpastoLotusBloom`, `ImpastoAlpineCrest`, `ImpastoPhoenixPlume`), 3D Japanese Kumiko Hinoki woodwork lattices (`KumikoLantern`), Generative Constructivism (`ConstructivistLoom`, `ConstructivistEclipse`, `ConstructivistOrigami`), abstract swirling arabesque Divisionist pointillism, 3D Voronoi Kintsugi fortification-agate plates, true 3D over-under triaxial Kagome silk-brocade weaves, conformal logarithmic-spiral Nautilus chambers, 3D Perlin shadow-box paper-cut scrolls, Taiji dual-sanctuary S-bridges, winding Shanshui river canyons, gilded silk-brocade reliefs & wind-combed dunes (`PaletteKnifeImpasto`, `PointillistLandscape`, `KintsugiGeode`, `KagomeSilkWeave`, `NautilusChamberScroll`, `PerlinYinYangVortex`, `PerlinShanshuiScroll`, `PerlinCanyonArch`, `PerlinBrocadeFan`, `PerlinBraidedRibbons`, `PerlinImpastoSwirl`, `PerlinPlumeTapestry`, `PerlinVelvetDunes`), M.C. Escher isohedral & conformal spiral metamorphosis woodcuts (*Day and Night*, *Path of Life / Whirlpools*, *Metamorphosis*), Descartes-Soddy Apollonian sphere packings, 10-fold Penrose P3 quasicrystal cloisonné medallions, 3D Alhambra Muqarnas honeycomb stalactite domes, Brazilian fortification agate geodes, Imperial Fabergé guilloché enamels, 3D Polar Aurora Borealis draperies, 3D depth-sorted Hopf & Lorenz silk sculptures, 3D laser-cut volcanic reliefs, 3D G-Buffer photonic feather & solar coronal plumes, bioluminescent deep-sea medusae, collision-free Fidenza lacquer looms, cloisonné enamel rose mandalas, flow fields, strange attractors, 3D terrain geomorphology, biological morphogenesis, 3D SDF raymarching, 3D dielectric refraction & caustics, spherical harmonics, general-relativistic gravitational lensing, complex phase portraits, differential topology, non-Euclidean geometry, Jean "Mœbius" Giraud *Ligne Claire* sci-fi printmaking, Piranesi/Dürer/Kepler Weingarten principal-curvature copperplate engraving, quasicrystals, stained-glass mosaics, 3D origami, and traditional printmaking.
+`generativeart` is a pure-`Go` generative art engine and algorithm collection supporting **195 generative art types** across 64-Bit Linear HDR Dark-Field Silica Radiolaria & Curl-Flow Silk-Smoke Veils (`HaeckelRadiolaria`, `FluidSmokeVeils`), Organic Turing-Coral Mokuhanga Lithography, Paul Klee Tunisian Gouache Mosaics & 64-Bit HDR Chaotic Silk Caustics (`CoralMeanderLitho`, `KleeMosaicBlocks`, `AttractorSilkCaustics`), Op-Art Silkscreen & Op-Kinetic Abstraction (`SwissGridInterference`, `EscherImpossibleRibbon`, `HyperbolicMoireFan`, `BridgetRileyCurrent`, `OpArtBlazeVortex`, `OpArtChevronLabyrinth`, `KineticMoireLoom`), 3D 4-sub-layer flat-chisel & palette-knife oil impasto (`PaletteKnifeImpasto`, `ImpastoLotusBloom`, `ImpastoAlpineCrest`, `ImpastoPhoenixPlume`), 3D Japanese Kumiko Hinoki woodwork lattices (`KumikoLantern`), Generative Constructivism (`ConstructivistLoom`, `ConstructivistEclipse`, `ConstructivistOrigami`), abstract swirling arabesque Divisionist pointillism, 3D Voronoi Kintsugi fortification-agate plates, true 3D over-under triaxial Kagome silk-brocade weaves, conformal logarithmic-spiral Nautilus chambers, 3D Perlin shadow-box paper-cut scrolls, Taiji dual-sanctuary S-bridges, winding Shanshui river canyons, gilded silk-brocade reliefs & wind-combed dunes (`PaletteKnifeImpasto`, `PointillistLandscape`, `KintsugiGeode`, `KagomeSilkWeave`, `NautilusChamberScroll`, `PerlinYinYangVortex`, `PerlinShanshuiScroll`, `PerlinCanyonArch`, `PerlinBrocadeFan`, `PerlinBraidedRibbons`, `PerlinImpastoSwirl`, `PerlinPlumeTapestry`, `PerlinVelvetDunes`), M.C. Escher isohedral & conformal spiral metamorphosis woodcuts (*Day and Night*, *Path of Life / Whirlpools*, *Metamorphosis*), Descartes-Soddy Apollonian sphere packings, 10-fold Penrose P3 quasicrystal cloisonné medallions, 3D Alhambra Muqarnas honeycomb stalactite domes, Brazilian fortification agate geodes, Imperial Fabergé guilloché enamels, 3D Polar Aurora Borealis draperies, 3D depth-sorted Hopf & Lorenz silk sculptures, 3D laser-cut volcanic reliefs, 3D G-Buffer photonic feather & solar coronal plumes, bioluminescent deep-sea medusae, collision-free Fidenza lacquer looms, cloisonné enamel rose mandalas, flow fields, strange attractors, 3D terrain geomorphology, biological morphogenesis, 3D SDF raymarching, 3D dielectric refraction & caustics, spherical harmonics, general-relativistic gravitational lensing, complex phase portraits, differential topology, non-Euclidean geometry, Jean "Mœbius" Giraud *Ligne Claire* sci-fi printmaking, Piranesi/Dürer/Kepler Weingarten principal-curvature copperplate engraving, quasicrystals, stained-glass mosaics, 3D origami, and traditional printmaking.
 
 - 🌐 **Live Interactive Web Gallery (GitHub Pages)**: **[https://jdxyw.github.io/generativeart/](https://jdxyw.github.io/generativeart/)**
 - 🖼️ **Full Code & Image Gallery (`gallery.md`)**: **[./gallery.md](./gallery.md)**
@@ -15,27 +15,27 @@
 
 ## Featured Gallery Highlights
 
-> Browse all **194 artworks**, full `Go` source snippets, and rendered previews in **[`gallery.md`](./gallery.md)** or on the **[Interactive GitHub Pages Gallery](https://jdxyw.github.io/generativeart/)**.
+> Browse all **195 artworks**, full `Go` source snippets, and rendered previews in **[`gallery.md`](./gallery.md)** or on the **[Interactive GitHub Pages Gallery](https://jdxyw.github.io/generativeart/)**.
 
-| [Coral Meander Litho](./gallery.md#coral-meander-litho) | [Klee Mosaic Blocks](./gallery.md#klee-mosaic-blocks) | [Attractor Silk Caustics](./gallery.md#attractor-silk-caustics) | [Swiss Grid Interference](./gallery.md#swiss-grid-interference) |
+| [Haeckel Radiolaria](./gallery.md#haeckel-radiolaria) | [Fluid Smoke Veils](./gallery.md#fluid-smoke-veils) | [Coral Meander Litho](./gallery.md#coral-meander-litho) | [Klee Mosaic Blocks](./gallery.md#klee-mosaic-blocks) |
 | :---: | :---: | :---: | :---: |
-| ![Coral Meander Litho](images/coralmeanderlitho.png) | ![Klee Mosaic Blocks](images/kleemosaicblocks.png) | ![Attractor Silk Caustics](images/attractorsilkcaustics.png) | ![Swiss Grid Interference](images/swissgridinterference.png) |
-| **[Escher Impossible Ribbon](./gallery.md#escher-impossible-ribbon)** | **[Hyperbolic Moire Fan](./gallery.md#hyperbolic-moire-fan)** | **[Bridget Riley Current](./gallery.md#bridget-riley-current)** | **[OpArt Blaze Vortex](./gallery.md#opart-blaze-vortex)** |
-| ![Escher Impossible Ribbon](images/escherimpossibleribbon.png) | ![Hyperbolic Moire Fan](images/hyperbolicmoirefan.png) | ![Bridget Riley Current](images/bridgetrileycurrent.png) | ![OpArt Blaze Vortex](images/opartblazevortex.png) |
-| **[OpArt Chevron Labyrinth](./gallery.md#opart-chevron-labyrinth)** | **[Kinetic Moire Loom](./gallery.md#kinetic-moire-loom)** | **[Impasto Lotus Bloom](./gallery.md#impasto-lotus-bloom)** | **[Kumiko Lantern](./gallery.md#kumiko-lantern)** |
-| ![OpArt Chevron Labyrinth](images/opartchevronlabyrinth.png) | ![Kinetic Moire Loom](images/kineticmoireloom.png) | ![Impasto Lotus Bloom](images/impastolotusbloom.png) | ![Kumiko Lantern](images/kumikolantern.png) |
+| ![Haeckel Radiolaria](images/haeckelradiolaria.png) | ![Fluid Smoke Veils](images/fluidsmokeveils.png) | ![Coral Meander Litho](images/coralmeanderlitho.png) | ![Klee Mosaic Blocks](images/kleemosaicblocks.png) |
+| **[Attractor Silk Caustics](./gallery.md#attractor-silk-caustics)** | **[Swiss Grid Interference](./gallery.md#swiss-grid-interference)** | **[Escher Impossible Ribbon](./gallery.md#escher-impossible-ribbon)** | **[Hyperbolic Moire Fan](./gallery.md#hyperbolic-moire-fan)** |
+| ![Attractor Silk Caustics](images/attractorsilkcaustics.png) | ![Swiss Grid Interference](images/swissgridinterference.png) | ![Escher Impossible Ribbon](images/escherimpossibleribbon.png) | ![Hyperbolic Moire Fan](images/hyperbolicmoirefan.png) |
+| **[Bridget Riley Current](./gallery.md#bridget-riley-current)** | **[OpArt Blaze Vortex](./gallery.md#opart-blaze-vortex)** | **[OpArt Chevron Labyrinth](./gallery.md#opart-chevron-labyrinth)** | **[Kinetic Moire Loom](./gallery.md#kinetic-moire-loom)** |
+| ![Bridget Riley Current](images/bridgetrileycurrent.png) | ![OpArt Blaze Vortex](images/opartblazevortex.png) | ![OpArt Chevron Labyrinth](images/opartchevronlabyrinth.png) | ![Kinetic Moire Loom](images/kineticmoireloom.png) |
 
-👉 **[View All 194 Artworks & Code Examples in `gallery.md` →](./gallery.md)**
+👉 **[View All 195 Artworks & Code Examples in `gallery.md` →](./gallery.md)**
 
 ### 🎞️ Seamless 600×600 HD Looping Animations (`DrawTimelapseFrames` + `ToGIF`)
 
-| Coral Meander Litho (`coralmeanderlitho`) | Klee Mosaic Blocks (`kleemosaicblocks`) | Attractor Silk Caustics (`attractorsilkcaustics`) | Swiss Grid Interference (`swissgridinterference`) |
+| Haeckel Radiolaria (`haeckelradiolaria`) | Fluid Smoke Veils (`fluidsmokeveils`) | Coral Meander Litho (`coralmeanderlitho`) | Klee Mosaic Blocks (`kleemosaicblocks`) |
 | :---: | :---: | :---: | :---: |
-| ![Coral Meander Litho Loop](images/coralmeanderlitho_loop.gif) | ![Klee Mosaic Blocks Loop](images/kleemosaicblocks_loop.gif) | ![Attractor Silk Caustics Loop](images/attractorsilkcaustics_loop.gif) | ![Swiss Grid Interference Loop](images/swissgridinterference_loop.gif) |
-| **Escher Impossible Ribbon (`escherimpossibleribbon`)** | **Hyperbolic Moiré Fan (`hyperbolicmoirefan`)** | **Bridget Riley Current (`bridgetrileycurrent`)** | **OpArt Blaze Vortex (`opartblazevortex`)** |
-| ![Escher Impossible Ribbon Loop](images/escherimpossibleribbon_loop.gif) | ![Hyperbolic Moire Fan Loop](images/hyperbolicmoirefan_loop.gif) | ![Bridget Riley Current Loop](images/bridgetrileycurrent_loop.gif) | ![OpArt Blaze Vortex Loop](images/opartblazevortex_loop.gif) |
-| **OpArt Chevron Labyrinth (`opartchevronlabyrinth`)** | **Op-Kinetic Loom (`kineticmoireloom`)** | **Impasto Lotus (`impastolotusbloom`)** | **Japanese Kumiko (`kumikolantern`)** |
-| ![OpArt Chevron Labyrinth Loop](images/opartchevronlabyrinth_loop.gif) | ![Kinetic Moire Loom Loop](images/kineticmoireloom_loop.gif) | ![Impasto Lotus Bloom Loop](images/impastolotusbloom_loop.gif) | ![Kumiko Lantern Loop](images/kumikolantern_loop.gif) |
+| ![Haeckel Radiolaria Loop](images/haeckelradiolaria_loop.gif) | ![Fluid Smoke Veils Loop](images/fluidsmokeveils_loop.gif) | ![Coral Meander Litho Loop](images/coralmeanderlitho_loop.gif) | ![Klee Mosaic Blocks Loop](images/kleemosaicblocks_loop.gif) |
+| **Attractor Silk Caustics (`attractorsilkcaustics`)** | **Swiss Grid Interference (`swissgridinterference`)** | **Escher Impossible Ribbon (`escherimpossibleribbon`)** | **Hyperbolic Moiré Fan (`hyperbolicmoirefan`)** |
+| ![Attractor Silk Caustics Loop](images/attractorsilkcaustics_loop.gif) | ![Swiss Grid Interference Loop](images/swissgridinterference_loop.gif) | ![Escher Impossible Ribbon Loop](images/escherimpossibleribbon_loop.gif) | ![Hyperbolic Moire Fan Loop](images/hyperbolicmoirefan_loop.gif) |
+| **Bridget Riley Current (`bridgetrileycurrent`)** | **OpArt Blaze Vortex (`opartblazevortex`)** | **OpArt Chevron Labyrinth (`opartchevronlabyrinth`)** | **Op-Kinetic Loom (`kineticmoireloom`)** |
+| ![Bridget Riley Current Loop](images/bridgetrileycurrent_loop.gif) | ![OpArt Blaze Vortex Loop](images/opartblazevortex_loop.gif) | ![OpArt Chevron Labyrinth Loop](images/opartchevronlabyrinth_loop.gif) | ![Kinetic Moire Loom Loop](images/kineticmoireloom_loop.gif) |
 | **Murano Glass Nautilus (`muranoglassnautilus`)** | **Haeckel Radiolaria (`haeckelradiolaria`)** | **Relativistic Lens (`relativisticlens`)** | **Weingarten Torus Knot (`weingartentorusknot`)** |
 | ![Murano Glass Nautilus Loop](images/muranoglassnautilus_loop.gif) | ![Haeckel Radiolaria Loop](images/haeckelradiolaria_loop.gif) | ![Relativistic Lens Loop](images/relativisticlens_loop.gif) | ![Weingarten Torus Knot Loop](images/weingartentorusknot_loop.gif) |
 
@@ -232,9 +232,13 @@ _ = poster.ToPNG("poster_dunhuang.png")
 
 ## Supported Art Types & Constructors
 
-All 194 generators implement `generativeart.Engine` under package `github.com/jdxyw/generativeart/arts` (see [gallery.md](./gallery.md) for visual examples and [docs/doc.md](./docs/doc.md) for parameter details):
+All 195 generators implement `generativeart.Engine` under package `github.com/jdxyw/generativeart/arts` (see [gallery.md](./gallery.md) for visual examples and [docs/doc.md](./docs/doc.md) for parameter details):
 
 ```go
+// Wave 41: Dark-Field Silica Radiolaria & 64-Bit HDR Curl-Flow Silk-Smoke Veils Duo (HaeckelRadiolaria, FluidSmokeVeils)
+NewHaeckelRadiolaria(shellDepth, spines int, glow float64)
+NewFluidSmokeVeils(ribbons, steps int, exposure float64)
+
 // Wave 40: Three-Worlds Exploration Trio (CoralMeanderLitho, KleeMosaicBlocks, AttractorSilkCaustics)
 NewCoralMeanderLitho(scale, levels int, warpAmp float64)
 NewKleeMosaicBlocks(subdivisions, archDensity int, patina float64)
@@ -313,9 +317,8 @@ NewVolcanicAtollTerraces(tiers, islands int, erosionStrength float64)
 NewPeacockOcelliPlumes(ocelli, barbCount int, filmNm float64)
 NewByzantineRoseMosaic(petals, rings int, ribbonSpiral float64)
 
-// Wave 24: Phase 2–5 Flagship Quartet (MuranoGlassNautilus, HaeckelRadiolaria, RelativisticLens, WeingartenTorusKnot)
+// Wave 24: Phase 2–5 Flagship Quartet (MuranoGlassNautilus, RelativisticLens, WeingartenTorusKnot)
 NewMuranoGlassNautilus(chambers, facets int, dispersion float64)
-NewHaeckelRadiolaria(shells, spineOrder int, poreScale float64)
 NewRelativisticLens(rings, jets int, spinRate float64)
 NewWeingartenTorusKnot(pWind, qWind int, tubeScale float64)
 

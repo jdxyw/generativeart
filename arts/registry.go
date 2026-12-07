@@ -507,6 +507,21 @@ func paramBool(p map[string]interface{}, key string, def bool) bool {
 }
 
 var registry = []ArtDescriptor{
+	// Wave 41: Haeckel Radiolaria Silica Skeleton & Fluid Smoke Veils
+	{
+		ID: "haeckelradiolaria", StructName: "haeckelRadiolaria", Category: "bio",
+		DefaultBG: color.RGBA{3, 8, 18, 255}, DefaultPal: "biolum",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewHaeckelRadiolaria(paramInt(p, "shellDepth", 3), paramInt(p, "spines", 20), paramFloat(p, "glow", 1.0))
+		},
+	},
+	{
+		ID: "fluidsmokeveils", StructName: "fluidSmokeVeils", Category: "flow",
+		DefaultBG: color.RGBA{3, 5, 11, 255}, DefaultPal: "nordic",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewFluidSmokeVeils(paramInt(p, "ribbons", 260), paramInt(p, "steps", 440), paramFloat(p, "exposure", 1.0))
+		},
+	},
 	// Wave 40: Three-Worlds Trio (Coral Meander Lithograph, Klee Gouache Mosaic Blocks & Attractor Silk Caustics)
 	{
 		ID: "coralmeanderlitho", StructName: "coralMeanderLitho", Category: "bio",
@@ -856,13 +871,6 @@ var registry = []ArtDescriptor{
 		DefaultBG: color.RGBA{248, 241, 224, 255}, DefaultPal: "dunhuang",
 		Build: func(p map[string]interface{}) generativeart.Engine {
 			return NewMuranoGlassNautilus(paramInt(p, "chambers", 14), paramInt(p, "facets", 5), paramFloat(p, "dispersion", 0.048))
-		},
-	},
-	{
-		ID: "haeckelradiolaria", StructName: "haeckelRadiolaria", Category: "bio",
-		DefaultBG: color.RGBA{248, 241, 224, 255}, DefaultPal: "oceanic",
-		Build: func(p map[string]interface{}) generativeart.Engine {
-			return NewHaeckelRadiolaria(paramInt(p, "shells", 3), paramInt(p, "spineOrder", 6), paramFloat(p, "poreScale", 1.0))
 		},
 	},
 	{

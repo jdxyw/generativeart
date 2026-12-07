@@ -2248,22 +2248,6 @@ mg := arts.NewMuranoGlassNautilus(14, 5, 0.048)
 
 ![](../images/muranoglassnautilus.png)
 
-## Haeckel Radiolaria
-
-`Haeckel Radiolaria` renders a 3D Ernst Haeckel (*Kunstformen der Natur*, 1904) biomineralized siliceous radiolarian endoskeleton with 3 concentric perforated geodesic silica shells, 20 radial 3-bladed crystal spicules with tiered verticil barbs, and a glowing cinnabar-gold protoplasmic central capsule over an abyssal Prussian-blue chromolithograph plate, using Phase 3–5 real orthonormal Spherical Harmonics (`common.SphericalHarmonicCartesian`) and intrinsic 3D Weingarten principal-curvature copperplate burin engraving (`render.Evaluate3DWeingartenEngraving`).
-
-### parameters
-
-- shells: Number of concentric nested endoskeleton shells (`1..3`, default `3`).
-- spineOrder: Spherical harmonic degree $l$ modulating the outer shell (`4..8`, default `6`).
-- poreScale: Spatial frequency multiplier for hexagonal *areolae* sieve pores (default `1.0`).
-
-```go
-hr := arts.NewHaeckelRadiolaria(3, 6, 1.0)
-```
-
-![](../images/haeckelradiolaria.png)
-
 ## Relativistic Lens
 
 `Relativistic Lens` integrates general-relativistic null geodesics around a spinning Schwarzschild/Kerr black hole framed by a 3D engraved Renaissance brass armillary sphere and stone observatory oculus, rendering the primary equatorial accretion disk, gravitationally lensed Einstein halo ring, critical photon sphere, helical polar astrophysical jets, and relativistic Doppler beaming via 8-band spectral Kubelka-Munk pigments and `Curl3D` MHD filaments.
@@ -3031,6 +3015,39 @@ asc := arts.NewAttractorSilkCaustics(1800000, 4, 1.0)
 ```
 
 ![](../images/attractorsilkcaustics.png)
+
+## Haeckel Radiolaria
+
+`Haeckel Radiolaria` synthesizes an Ernst Haeckel *Kunstformen der Natur* (1904, Plates 61 & 91) inspired 64-bit Linear HDR dark-field optical microscopy simulation (`海克尔暗视野显微三维镂空硅质放射虫：Goldberg 多面体玻璃网壳、香槟金髓壳与轮生倒刺骨针`), projecting a 3D concentric Goldberg-geodesic perforated opaline silica endoskeleton, counter-rotating champagne-gold medullary lattice cage, luminous rose-coral protoplasmic nucleolus, and fluted radial crystal spicules with *Aulacantha*-style verticil cross-barbs suspended in an abyssal dark-field void.
+
+### parameters
+
+- shellDepth: Subdivision depth of the 3D Goldberg-geodesic perforated silica endoskeleton (default `3`).
+- spines: Number of primary radial crystal spicules with verticil cross-barbs (default `20`).
+- glow: Dark-field optical microscopy bioluminescent radiance and bloom multiplier (default `1.0`).
+
+```go
+hr := arts.NewHaeckelRadiolaria(3, 20, 1.0)
+```
+
+![](../images/haeckelradiolaria.png)
+
+## Fluid Smoke Veils
+
+`Fluid Smoke Veils` synthesizes a 64-bit linear HDR divergence-free curl-flow silk-smoke veil sculpture (`64位线性高动态无散旋度流丝绸烟幕焦散雕塑：冰川翡翠与熔金薄纱涡流`), advecting three ultra-dense 3D silk-smoke organza sheets through a divergence-free streamfunction $\psi(x, y, \phi)$ combining counter-rotating Gaussian vortex dipoles, periodic Perlin curl-noise, and an S-curve carrier stream via RK2 midpoint integration, then projecting the continuous 3D sheets with bilinear spine interpolation, 2D Martin Roberts $R_2$ sub-cell sampling, and depth-of-field bilinear/tent splatting into a 64-bit float HDR buffer with two-scale separable HDR bloom and log-density ACES filmic tone mapping over a velvet obsidian darkroom void.
+
+### parameters
+
+- ribbons: Number of advected 3D silk-smoke veil spine filaments across the three sheets (default `260`).
+- steps: Number of RK2 divergence-free streamfunction advection steps per filament (default `440`).
+- exposure: Linear HDR exposure and optical caustic fold radiance multiplier before ACES tone mapping (default `1.0`).
+
+```go
+fsv := arts.NewFluidSmokeVeils(260, 440, 1.0)
+```
+
+![](../images/fluidsmokeveils.png)
+
 
 
 

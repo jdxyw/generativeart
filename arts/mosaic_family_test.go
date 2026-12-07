@@ -91,7 +91,6 @@ func TestMosaicFamilyGenerators(t *testing.T) {
 		{"MoebiusHermeticGarage", NewMoebiusHermeticGarage(24, 6, 0.36)},
 		{"CalabiYauManifold", NewCalabiYauManifold(5, 2, 0.35)},
 		{"MuranoGlassNautilus", NewMuranoGlassNautilus(14, 5, 0.048)},
-		{"HaeckelRadiolaria", NewHaeckelRadiolaria(3, 6, 1.0)},
 		{"RelativisticLens", NewRelativisticLens(4, 2, 0.85)},
 		{"WeingartenTorusKnot", NewWeingartenTorusKnot(2, 3, 1.0)},
 		{"HopfTorusSilk", NewHopfTorusSilk(6, 16, 0.72)},
@@ -140,6 +139,8 @@ func TestMosaicFamilyGenerators(t *testing.T) {
 		{"CoralMeanderLitho", NewCoralMeanderLitho(11, 5, 1.0)},
 		{"KleeMosaicBlocks", NewKleeMosaicBlocks(6, 4, 1.0)},
 		{"AttractorSilkCaustics", NewAttractorSilkCaustics(180000, 4, 1.0)},
+		{"HaeckelRadiolaria", NewHaeckelRadiolaria(3, 20, 1.0)},
+		{"FluidSmokeVeils", NewFluidSmokeVeils(80, 160, 1.0)},
 	}
 
 	for _, tc := range cases {
@@ -210,6 +211,8 @@ func TestWave36SeamlessLoopPeriodicity(t *testing.T) {
 		{"CoralMeanderLitho", NewCoralMeanderLitho(11, 5, 1.0)},
 		{"KleeMosaicBlocks", NewKleeMosaicBlocks(6, 4, 1.0)},
 		{"AttractorSilkCaustics", NewAttractorSilkCaustics(180000, 4, 1.0)},
+		{"HaeckelRadiolaria", NewHaeckelRadiolaria(3, 20, 1.0)},
+		{"FluidSmokeVeils", NewFluidSmokeVeils(80, 160, 1.0)},
 	}
 	for _, tc := range anims {
 		t.Run(tc.name, func(t *testing.T) {

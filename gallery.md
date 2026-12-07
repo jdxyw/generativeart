@@ -8,15 +8,17 @@ This gallery contains standalone `Go` usage examples and rendered outputs for `g
 
 ## 🎞️ Seamless 600×600 HD Looping GIF Animations (`DrawTimelapseFrames` + `ToGIF`)
 
-| Coral Meander Litho (`coralmeanderlitho`) | Klee Mosaic Blocks (`kleemosaicblocks`) | Attractor Silk Caustics (`attractorsilkcaustics`) | Swiss Grid Interference (`swissgridinterference`) |
+| Haeckel Radiolaria (`haeckelradiolaria`) | Fluid Smoke Veils (`fluidsmokeveils`) | Coral Meander Litho (`coralmeanderlitho`) | Klee Mosaic Blocks (`kleemosaicblocks`) |
 | :---: | :---: | :---: | :---: |
-| ![Coral Meander Litho Loop](images/coralmeanderlitho_loop.gif) | ![Klee Mosaic Blocks Loop](images/kleemosaicblocks_loop.gif) | ![Attractor Silk Caustics Loop](images/attractorsilkcaustics_loop.gif) | ![Swiss Grid Interference Loop](images/swissgridinterference_loop.gif) |
-| **Escher Impossible Ribbon (`escherimpossibleribbon`)** | **Hyperbolic Moiré Fan (`hyperbolicmoirefan`)** | **Bridget Riley Current (`bridgetrileycurrent`)** | **OpArt Blaze Vortex (`opartblazevortex`)** |
-| ![Escher Impossible Ribbon Loop](images/escherimpossibleribbon_loop.gif) | ![Hyperbolic Moire Fan Loop](images/hyperbolicmoirefan_loop.gif) | ![Bridget Riley Current Loop](images/bridgetrileycurrent_loop.gif) | ![OpArt Blaze Vortex Loop](images/opartblazevortex_loop.gif) |
-| **OpArt Chevron Labyrinth (`opartchevronlabyrinth`)** | **Op-Kinetic Loom (`kineticmoireloom`)** | **Impasto Lotus (`impastolotusbloom`)** | **Japanese Kumiko (`kumikolantern`)** |
-| ![OpArt Chevron Labyrinth Loop](images/opartchevronlabyrinth_loop.gif) | ![Kinetic Moire Loom Loop](images/kineticmoireloom_loop.gif) | ![Impasto Lotus Bloom Loop](images/impastolotusbloom_loop.gif) | ![Kumiko Lantern Loop](images/kumikolantern_loop.gif) |
+| ![Haeckel Radiolaria Loop](images/haeckelradiolaria_loop.gif) | ![Fluid Smoke Veils Loop](images/fluidsmokeveils_loop.gif) | ![Coral Meander Litho Loop](images/coralmeanderlitho_loop.gif) | ![Klee Mosaic Blocks Loop](images/kleemosaicblocks_loop.gif) |
+| **Attractor Silk Caustics (`attractorsilkcaustics`)** | **Swiss Grid Interference (`swissgridinterference`)** | **Escher Impossible Ribbon (`escherimpossibleribbon`)** | **Hyperbolic Moiré Fan (`hyperbolicmoirefan`)** |
+| ![Attractor Silk Caustics Loop](images/attractorsilkcaustics_loop.gif) | ![Swiss Grid Interference Loop](images/swissgridinterference_loop.gif) | ![Escher Impossible Ribbon Loop](images/escherimpossibleribbon_loop.gif) | ![Hyperbolic Moire Fan Loop](images/hyperbolicmoirefan_loop.gif) |
+| **Bridget Riley Current (`bridgetrileycurrent`)** | **OpArt Blaze Vortex (`opartblazevortex`)** | **OpArt Chevron Labyrinth (`opartchevronlabyrinth`)** | **Op-Kinetic Loom (`kineticmoireloom`)** |
+| ![Bridget Riley Current Loop](images/bridgetrileycurrent_loop.gif) | ![OpArt Blaze Vortex Loop](images/opartblazevortex_loop.gif) | ![OpArt Chevron Labyrinth Loop](images/opartchevronlabyrinth_loop.gif) | ![Kinetic Moire Loom Loop](images/kineticmoireloom_loop.gif) |
 
 ```bash
+go run ./cmd/genart render -art haeckelradiolaria        -w 600 -h 600 -frames 20 -delay 7  -out images/haeckelradiolaria_loop.gif
+go run ./cmd/genart render -art fluidsmokeveils          -w 600 -h 600 -frames 28 -delay 8  -out images/fluidsmokeveils_loop.gif
 go run ./cmd/genart render -art coralmeanderlitho        -w 600 -h 600 -frames 20 -delay 7  -out images/coralmeanderlitho_loop.gif
 go run ./cmd/genart render -art kleemosaicblocks         -w 600 -h 600 -frames 20 -delay 7  -out images/kleemosaicblocks_loop.gif
 go run ./cmd/genart render -art attractorsilkcaustics    -w 600 -h 600 -frames 20 -delay 7  -out images/attractorsilkcaustics_loop.gif
@@ -123,6 +125,9 @@ go run ./cmd/genart poster -art voronoicrystal -grid 2x2 -panel 360 -theme light
 
 ## Table of Contents
 
+- [Wave 41: Dark-Field Silica Radiolaria & 64-Bit HDR Curl-Flow Silk-Smoke Veils Duo](#wave-41-dark-field-silica-radiolaria--64-bit-hdr-curl-flow-silk-smoke-veils-duo)
+  - [Haeckel Radiolaria](#haeckel-radiolaria)
+  - [Fluid Smoke Veils](#fluid-smoke-veils)
 - [Wave 40: Three-Worlds Exploration Trio — Organic Turing-Coral Mokuhanga Lithograph, Paul Klee Tunisian Gouache Mosaic Blocks & 64-Bit HDR Attractor Silk Caustics](#wave-40-three-worlds-exploration-trio--organic-turing-coral-mokuhanga-lithograph-paul-klee-tunisian-gouache-mosaic-blocks--64-bit-hdr-attractor-silk-caustics)
   - [Coral Meander Litho](#coral-meander-litho)
   - [Klee Mosaic Blocks](#klee-mosaic-blocks)
@@ -188,7 +193,6 @@ go run ./cmd/genart poster -art voronoicrystal -grid 2x2 -panel 360 -theme light
   - [Byzantine Rose Mosaic](#byzantine-rose-mosaic)
 - [Wave 24: Phase 2–5 Flagship Quartet — Venetian Murano Blown-Glass Nautilus, Haeckel 3D Silica Radiolaria, Relativistic Black-Hole Gravitational Lens & Weingarten Torus-Knot Sculpture](#wave-24-phase-25-flagship-quartet--venetian-murano-blown-glass-nautilus-haeckel-3d-silica-radiolaria-relativistic-black-hole-gravitational-lens--weingarten-torus-knot-sculpture)
   - [Murano Glass Nautilus](#murano-glass-nautilus)
-  - [Haeckel Radiolaria](#haeckel-radiolaria)
   - [Relativistic Lens](#relativistic-lens)
   - [Weingarten Torus Knot](#weingarten-torus-knot)
 - [Wave 23: Master Architecture, Celestial Mechanics & Sci-Fi Megastructures — Borges Library of Babel, Kepler Mysterium Cosmographicum, Mœbius Hermetic Garage & Calabi-Yau Algebraic Manifold](#wave-23-master-architecture-celestial-mechanics--sci-fi-megastructures--borges-library-of-babel-kepler-mysterium-cosmographicum-mœbius-hermetic-garage--calabi-yau-algebraic-manifold)
@@ -350,6 +354,62 @@ go run ./cmd/genart poster -art voronoicrystal -grid 2x2 -panel 360 -theme light
   - [Silk Sky](#silk-sky)
   - [Circle Move](#circle-move)
   - [Random Circle](#random-circle)
+
+---
+
+## Wave 41: Dark-Field Silica Radiolaria & 64-Bit HDR Curl-Flow Silk-Smoke Veils Duo
+
+### Haeckel Radiolaria
+
+```go
+package main
+
+import (
+	"image/color"
+
+	"github.com/jdxyw/generativeart"
+	"github.com/jdxyw/generativeart/arts"
+	"github.com/jdxyw/generativeart/common"
+)
+
+func main() {
+	c := generativeart.NewCanva(600, 600)
+	c.SetSeed(20260618)
+	c.SetBackground(color.RGBA{R: 3, G: 8, B: 18, A: 255})
+	c.FillBackground()
+	c.SetColorSchema(common.Biolum)
+	c.Draw(arts.NewHaeckelRadiolaria(3, 20, 1.0))
+	c.ToPNG("haeckelradiolaria.png")
+}
+```
+
+![Haeckel Radiolaria](images/haeckelradiolaria.png)
+
+### Fluid Smoke Veils
+
+```go
+package main
+
+import (
+	"image/color"
+
+	"github.com/jdxyw/generativeart"
+	"github.com/jdxyw/generativeart/arts"
+	"github.com/jdxyw/generativeart/common"
+)
+
+func main() {
+	c := generativeart.NewCanva(600, 600)
+	c.SetSeed(20260618)
+	c.SetBackground(color.RGBA{R: 3, G: 5, B: 11, A: 255})
+	c.FillBackground()
+	c.SetColorSchema(common.Nordic)
+	c.Draw(arts.NewFluidSmokeVeils(260, 440, 1.0))
+	c.ToPNG("fluidsmokeveils.png")
+}
+```
+
+![Fluid Smoke Veils](images/fluidsmokeveils.png)
 
 ---
 
@@ -1640,32 +1700,6 @@ func main() {
 ```
 
 ![Murano Glass Nautilus](images/muranoglassnautilus.png)
-
-### Haeckel Radiolaria
-
-```go
-package main
-
-import (
-	"image/color"
-
-	"github.com/jdxyw/generativeart"
-	"github.com/jdxyw/generativeart/arts"
-	"github.com/jdxyw/generativeart/common"
-)
-
-func main() {
-	c := generativeart.NewCanva(600, 600)
-	c.SetSeed(20262402)
-	c.SetBackground(color.RGBA{R: 248, G: 241, B: 224, A: 255})
-	c.FillBackground()
-	c.SetColorSchema(common.Oceanic)
-	c.Draw(arts.NewHaeckelRadiolaria(3, 6, 1.0))
-	c.ToPNG("haeckelradiolaria.png")
-}
-```
-
-![Haeckel Radiolaria](images/haeckelradiolaria.png)
 
 ### Relativistic Lens
 
