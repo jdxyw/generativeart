@@ -507,6 +507,43 @@ func paramBool(p map[string]interface{}, key string, def bool) bool {
 }
 
 var registry = []ArtDescriptor{
+	// Wave 43: Kandinsky & Bauhaus Modernist Paper Quartet (KandinskySymphony + 3 sister compositions)
+	{
+		ID: "kandinskysymphony", StructName: "kandinskySymphony", Category: "media",
+		DefaultBG: color.RGBA{242, 236, 224, 255}, DefaultPal: "bauhaus",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewKandinskySymphony(paramInt(p, "orbs", 14), paramInt(p, "chords", 18), paramFloat(p, "grain", 1.0))
+		},
+	},
+	{
+		ID: "kandinskycirclesincircle", StructName: "kandinskyCirclesInCircle", Category: "media",
+		DefaultBG: color.RGBA{242, 236, 224, 255}, DefaultPal: "bauhaus",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewKandinskyCirclesInCircle(paramInt(p, "orbs", 24), paramInt(p, "beams", 2), paramFloat(p, "grain", 1.0))
+		},
+	},
+	{
+		ID: "bauhausyellowredblue", StructName: "bauhausYellowRedBlue", Category: "media",
+		DefaultBG: color.RGBA{242, 236, 224, 255}, DefaultPal: "bauhaus",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewBauhausYellowRedBlue(paramInt(p, "planes", 16), paramInt(p, "ribbons", 6), paramFloat(p, "grain", 1.0))
+		},
+	},
+	{
+		ID: "klintbauhausaltarpiece", StructName: "klintBauhausAltarpiece", Category: "media",
+		DefaultBG: color.RGBA{242, 236, 224, 255}, DefaultPal: "bauhaus",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewKlintBauhausAltarpiece(paramInt(p, "tiers", 7), paramInt(p, "rings", 10), paramFloat(p, "grain", 1.0))
+		},
+	},
+	// Wave 42: Monet Light & Shadow Abstract Oil Brushwork (MonetLightImpression)
+	{
+		ID: "monetlightimpression", StructName: "monetLightImpression", Category: "media",
+		DefaultBG: color.RGBA{234, 227, 212, 255}, DefaultPal: "monet",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewMonetLightImpression(paramInt(p, "strokes", 3400), paramFloat(p, "lightWarmth", 1.0), paramFloat(p, "impasto", 1.0))
+		},
+	},
 	// Wave 41: Haeckel Radiolaria Silica Skeleton & Fluid Smoke Veils
 	{
 		ID: "haeckelradiolaria", StructName: "haeckelRadiolaria", Category: "bio",

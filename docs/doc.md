@@ -3048,7 +3048,19 @@ fsv := arts.NewFluidSmokeVeils(260, 440, 1.0)
 
 ![](../images/fluidsmokeveils.png)
 
+## Monet Light Impression
 
+`Monet Light Impression` synthesizes a museum-grade Claude Monet Giverny water-garden light-and-shadow abstract oil brushstroke painting (`莫奈光影油画笔触抽象：吉维尼晨曦睡莲池光影、破碎色彩双载猪鬃笔触与2.5D厚涂肌理`), executing a 4-pass wet-into-wet physical hog-bristle oil painting simulation over warm gesso-primed raw linen canvas tooth (`Pass I` broad atmospheric pochade underpainting, `Pass II` medium sculptural water-current and willow-veil strokes, `Pass III` directional broken-color comma dabs and lily-pad clusters, and `Pass IV` high-relief sunlit impasto flecks), complete with double-loaded bristle color streaking, dry-brush canvas-tooth grazing, Impressionist violet-ultramarine colored shadows (zero dead black), and 2.5D raking museum-light impasto relief shading.
 
+### parameters
 
+- strokes: Total number of multi-pass hog-bristle oil brushstrokes (default `3400`).
+- lightWarmth: Sunlit golden-coral warmth and diagonal light-corridor intensity multiplier (default `1.0`).
+- impasto: 2.5D paint-ridge height and raking-light relief contrast multiplier (default `1.0`).
+
+```go
+mli := arts.NewMonetLightImpression(3400, 1.0, 1.0)
+```
+
+![](../images/monetlightimpression.png)
 

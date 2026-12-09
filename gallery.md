@@ -8,15 +8,16 @@ This gallery contains standalone `Go` usage examples and rendered outputs for `g
 
 ## 🎞️ Seamless 600×600 HD Looping GIF Animations (`DrawTimelapseFrames` + `ToGIF`)
 
-| Haeckel Radiolaria (`haeckelradiolaria`) | Fluid Smoke Veils (`fluidsmokeveils`) | Coral Meander Litho (`coralmeanderlitho`) | Klee Mosaic Blocks (`kleemosaicblocks`) |
+| Monet Light Impression (`monetlightimpression`) | Haeckel Radiolaria (`haeckelradiolaria`) | Fluid Smoke Veils (`fluidsmokeveils`) | Coral Meander Litho (`coralmeanderlitho`) |
 | :---: | :---: | :---: | :---: |
-| ![Haeckel Radiolaria Loop](images/haeckelradiolaria_loop.gif) | ![Fluid Smoke Veils Loop](images/fluidsmokeveils_loop.gif) | ![Coral Meander Litho Loop](images/coralmeanderlitho_loop.gif) | ![Klee Mosaic Blocks Loop](images/kleemosaicblocks_loop.gif) |
-| **Attractor Silk Caustics (`attractorsilkcaustics`)** | **Swiss Grid Interference (`swissgridinterference`)** | **Escher Impossible Ribbon (`escherimpossibleribbon`)** | **Hyperbolic Moiré Fan (`hyperbolicmoirefan`)** |
-| ![Attractor Silk Caustics Loop](images/attractorsilkcaustics_loop.gif) | ![Swiss Grid Interference Loop](images/swissgridinterference_loop.gif) | ![Escher Impossible Ribbon Loop](images/escherimpossibleribbon_loop.gif) | ![Hyperbolic Moire Fan Loop](images/hyperbolicmoirefan_loop.gif) |
-| **Bridget Riley Current (`bridgetrileycurrent`)** | **OpArt Blaze Vortex (`opartblazevortex`)** | **OpArt Chevron Labyrinth (`opartchevronlabyrinth`)** | **Op-Kinetic Loom (`kineticmoireloom`)** |
-| ![Bridget Riley Current Loop](images/bridgetrileycurrent_loop.gif) | ![OpArt Blaze Vortex Loop](images/opartblazevortex_loop.gif) | ![OpArt Chevron Labyrinth Loop](images/opartchevronlabyrinth_loop.gif) | ![Kinetic Moire Loom Loop](images/kineticmoireloom_loop.gif) |
+| ![Monet Light Impression Loop](images/monetlightimpression_loop.gif) | ![Haeckel Radiolaria Loop](images/haeckelradiolaria_loop.gif) | ![Fluid Smoke Veils Loop](images/fluidsmokeveils_loop.gif) | ![Coral Meander Litho Loop](images/coralmeanderlitho_loop.gif) |
+| **Klee Mosaic Blocks (`kleemosaicblocks`)** | **Attractor Silk Caustics (`attractorsilkcaustics`)** | **Swiss Grid Interference (`swissgridinterference`)** | **Escher Impossible Ribbon (`escherimpossibleribbon`)** |
+| ![Klee Mosaic Blocks Loop](images/kleemosaicblocks_loop.gif) | ![Attractor Silk Caustics Loop](images/attractorsilkcaustics_loop.gif) | ![Swiss Grid Interference Loop](images/swissgridinterference_loop.gif) | ![Escher Impossible Ribbon Loop](images/escherimpossibleribbon_loop.gif) |
+| **Hyperbolic Moiré Fan (`hyperbolicmoirefan`)** | **Bridget Riley Current (`bridgetrileycurrent`)** | **OpArt Blaze Vortex (`opartblazevortex`)** | **OpArt Chevron Labyrinth (`opartchevronlabyrinth`)** |
+| ![Hyperbolic Moire Fan Loop](images/hyperbolicmoirefan_loop.gif) | ![Bridget Riley Current Loop](images/bridgetrileycurrent_loop.gif) | ![OpArt Blaze Vortex Loop](images/opartblazevortex_loop.gif) | ![OpArt Chevron Labyrinth Loop](images/opartchevronlabyrinth_loop.gif) |
 
 ```bash
+go run ./cmd/genart render -art monetlightimpression     -w 600 -h 600 -frames 24 -delay 10 -out images/monetlightimpression_loop.gif
 go run ./cmd/genart render -art haeckelradiolaria        -w 600 -h 600 -frames 20 -delay 7  -out images/haeckelradiolaria_loop.gif
 go run ./cmd/genart render -art fluidsmokeveils          -w 600 -h 600 -frames 28 -delay 8  -out images/fluidsmokeveils_loop.gif
 go run ./cmd/genart render -art coralmeanderlitho        -w 600 -h 600 -frames 20 -delay 7  -out images/coralmeanderlitho_loop.gif
@@ -125,6 +126,8 @@ go run ./cmd/genart poster -art voronoicrystal -grid 2x2 -panel 360 -theme light
 
 ## Table of Contents
 
+- [Wave 42: Claude Monet Light & Shadow Abstract Oil Brushstroke Impression](#wave-42-claude-monet-light--shadow-abstract-oil-brushstroke-impression)
+  - [Monet Light Impression](#monet-light-impression)
 - [Wave 41: Dark-Field Silica Radiolaria & 64-Bit HDR Curl-Flow Silk-Smoke Veils Duo](#wave-41-dark-field-silica-radiolaria--64-bit-hdr-curl-flow-silk-smoke-veils-duo)
   - [Haeckel Radiolaria](#haeckel-radiolaria)
   - [Fluid Smoke Veils](#fluid-smoke-veils)
@@ -354,6 +357,36 @@ go run ./cmd/genart poster -art voronoicrystal -grid 2x2 -panel 360 -theme light
   - [Silk Sky](#silk-sky)
   - [Circle Move](#circle-move)
   - [Random Circle](#random-circle)
+
+---
+
+## Wave 42: Claude Monet Light & Shadow Abstract Oil Brushstroke Impression
+
+### Monet Light Impression
+
+```go
+package main
+
+import (
+	"image/color"
+
+	"github.com/jdxyw/generativeart"
+	"github.com/jdxyw/generativeart/arts"
+	"github.com/jdxyw/generativeart/common"
+)
+
+func main() {
+	c := generativeart.NewCanva(600, 600)
+	c.SetSeed(20260818)
+	c.SetBackground(color.RGBA{R: 234, G: 227, B: 212, A: 255})
+	c.FillBackground()
+	c.SetColorSchema(common.Monet)
+	c.Draw(arts.NewMonetLightImpression(3400, 1.0, 1.0))
+	c.ToPNG("monetlightimpression.png")
+}
+```
+
+![Monet Light Impression](images/monetlightimpression.png)
 
 ---
 

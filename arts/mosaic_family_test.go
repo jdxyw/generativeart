@@ -141,6 +141,11 @@ func TestMosaicFamilyGenerators(t *testing.T) {
 		{"AttractorSilkCaustics", NewAttractorSilkCaustics(180000, 4, 1.0)},
 		{"HaeckelRadiolaria", NewHaeckelRadiolaria(3, 20, 1.0)},
 		{"FluidSmokeVeils", NewFluidSmokeVeils(80, 160, 1.0)},
+		{"MonetLightImpression", NewMonetLightImpression(900, 1.0, 1.0)},
+		{"KandinskySymphony", NewKandinskySymphony(14, 18, 1.0)},
+		{"KandinskyCirclesInCircle", NewKandinskyCirclesInCircle(24, 2, 1.0)},
+		{"BauhausYellowRedBlue", NewBauhausYellowRedBlue(16, 6, 1.0)},
+		{"KlintBauhausAltarpiece", NewKlintBauhausAltarpiece(7, 10, 1.0)},
 	}
 
 	for _, tc := range cases {
@@ -213,6 +218,11 @@ func TestWave36SeamlessLoopPeriodicity(t *testing.T) {
 		{"AttractorSilkCaustics", NewAttractorSilkCaustics(180000, 4, 1.0)},
 		{"HaeckelRadiolaria", NewHaeckelRadiolaria(3, 20, 1.0)},
 		{"FluidSmokeVeils", NewFluidSmokeVeils(80, 160, 1.0)},
+		{"MonetLightImpression", NewMonetLightImpression(900, 1.0, 1.0)},
+		{"KandinskySymphony", NewKandinskySymphony(14, 18, 1.0)},
+		{"KandinskyCirclesInCircle", NewKandinskyCirclesInCircle(24, 2, 1.0)},
+		{"BauhausYellowRedBlue", NewBauhausYellowRedBlue(16, 6, 1.0)},
+		{"KlintBauhausAltarpiece", NewKlintBauhausAltarpiece(7, 10, 1.0)},
 	}
 	for _, tc := range anims {
 		t.Run(tc.name, func(t *testing.T) {
