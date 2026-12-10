@@ -274,7 +274,7 @@ func runRender(args []string) {
 	delay := fs.Int("delay", 8, "Frame delay in centiseconds (for .gif/.apng)")
 	shutter := fs.Float64("shutter", 0, "Shutter-angle fraction in [0, 1] for temporal motion blur in .gif animations")
 	subsamples := fs.Int("subsamples", 1, "Number of temporal sub-samples per frame for motion blur (e.g. 4)")
-	colors := fs.Int("colors", 31, "Maximum opaque colors in shared GIF palette (2..255, default 31)")
+	colors := fs.Int("colors", 255, "Maximum opaque colors in shared GIF palette (2..255, default 255)")
 	out := fs.String("out", "output.png", "Output file path (.png, .apng, .hdr, .svg, .pdf, .gif, .jpg)")
 	pf := registerPostFlags(fs)
 	_ = fs.Parse(args)

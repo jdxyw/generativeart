@@ -8,15 +8,19 @@ This gallery contains standalone `Go` usage examples and rendered outputs for `g
 
 ## 🎞️ Seamless 600×600 HD Looping GIF Animations (`DrawTimelapseFrames` + `ToGIF`)
 
-| Monet Light Impression (`monetlightimpression`) | Haeckel Radiolaria (`haeckelradiolaria`) | Fluid Smoke Veils (`fluidsmokeveils`) | Coral Meander Litho (`coralmeanderlitho`) |
+| Kandinsky Symphony (`kandinskysymphony`) | Circles in a Circle (`kandinskycirclesincircle`) | Bauhaus Yellow-Red-Blue (`bauhausyellowredblue`) | Klint Bauhaus Altarpiece (`klintbauhausaltarpiece`) |
 | :---: | :---: | :---: | :---: |
-| ![Monet Light Impression Loop](images/monetlightimpression_loop.gif) | ![Haeckel Radiolaria Loop](images/haeckelradiolaria_loop.gif) | ![Fluid Smoke Veils Loop](images/fluidsmokeveils_loop.gif) | ![Coral Meander Litho Loop](images/coralmeanderlitho_loop.gif) |
-| **Klee Mosaic Blocks (`kleemosaicblocks`)** | **Attractor Silk Caustics (`attractorsilkcaustics`)** | **Swiss Grid Interference (`swissgridinterference`)** | **Escher Impossible Ribbon (`escherimpossibleribbon`)** |
-| ![Klee Mosaic Blocks Loop](images/kleemosaicblocks_loop.gif) | ![Attractor Silk Caustics Loop](images/attractorsilkcaustics_loop.gif) | ![Swiss Grid Interference Loop](images/swissgridinterference_loop.gif) | ![Escher Impossible Ribbon Loop](images/escherimpossibleribbon_loop.gif) |
-| **Hyperbolic Moiré Fan (`hyperbolicmoirefan`)** | **Bridget Riley Current (`bridgetrileycurrent`)** | **OpArt Blaze Vortex (`opartblazevortex`)** | **OpArt Chevron Labyrinth (`opartchevronlabyrinth`)** |
-| ![Hyperbolic Moire Fan Loop](images/hyperbolicmoirefan_loop.gif) | ![Bridget Riley Current Loop](images/bridgetrileycurrent_loop.gif) | ![OpArt Blaze Vortex Loop](images/opartblazevortex_loop.gif) | ![OpArt Chevron Labyrinth Loop](images/opartchevronlabyrinth_loop.gif) |
+| ![Kandinsky Symphony Loop](images/kandinskysymphony_loop.gif) | ![Kandinsky Circles in Circle Loop](images/kandinskycirclesincircle_loop.gif) | ![Bauhaus Yellow Red Blue Loop](images/bauhausyellowredblue_loop.gif) | ![Klint Bauhaus Altarpiece Loop](images/klintbauhausaltarpiece_loop.gif) |
+| **Monet Light Impression (`monetlightimpression`)** | **Haeckel Radiolaria (`haeckelradiolaria`)** | **Fluid Smoke Veils (`fluidsmokeveils`)** | **Attractor Silk Caustics (`attractorsilkcaustics`)** |
+| ![Monet Light Impression Loop](images/monetlightimpression_loop.gif) | ![Haeckel Radiolaria Loop](images/haeckelradiolaria_loop.gif) | ![Fluid Smoke Veils Loop](images/fluidsmokeveils_loop.gif) | ![Attractor Silk Caustics Loop](images/attractorsilkcaustics_loop.gif) |
+| **Turing-Coral Mokuhanga (`coralmeanderlitho`)** | **Klee Tunisian Gouache (`kleemosaicblocks`)** | **Swiss Multi-Scale Truchet (`swissgridinterference`)** | **Escher Isometric Ribbon (`escherimpossibleribbon`)** |
+| ![Coral Meander Litho Loop](images/coralmeanderlitho_loop.gif) | ![Klee Mosaic Blocks Loop](images/kleemosaicblocks_loop.gif) | ![Swiss Grid Interference Loop](images/swissgridinterference_loop.gif) | ![Escher Impossible Ribbon Loop](images/escherimpossibleribbon_loop.gif) |
 
 ```bash
+go run ./cmd/genart render -art kandinskysymphony        -w 600 -h 600 -frames 24 -delay 10 -out images/kandinskysymphony_loop.gif
+go run ./cmd/genart render -art kandinskycirclesincircle -w 600 -h 600 -frames 24 -delay 10 -out images/kandinskycirclesincircle_loop.gif
+go run ./cmd/genart render -art bauhausyellowredblue     -w 600 -h 600 -frames 24 -delay 10 -out images/bauhausyellowredblue_loop.gif
+go run ./cmd/genart render -art klintbauhausaltarpiece   -w 600 -h 600 -frames 24 -delay 10 -out images/klintbauhausaltarpiece_loop.gif
 go run ./cmd/genart render -art monetlightimpression     -w 600 -h 600 -frames 24 -delay 10 -out images/monetlightimpression_loop.gif
 go run ./cmd/genart render -art haeckelradiolaria        -w 600 -h 600 -frames 20 -delay 7  -out images/haeckelradiolaria_loop.gif
 go run ./cmd/genart render -art fluidsmokeveils          -w 600 -h 600 -frames 28 -delay 8  -out images/fluidsmokeveils_loop.gif
@@ -126,6 +130,17 @@ go run ./cmd/genart poster -art voronoicrystal -grid 2x2 -panel 360 -theme light
 
 ## Table of Contents
 
+- [Wave 44: 1200×1200 Ultra-HD 3D Volumetric Baroque Fractal Macro Quintet — Velvet Garnet Filigree, Baroque Nautilus Cinnabar, Triplex Amethyst Coral, Juliabulb Malachite Gilt & Mandelbulb Baroque Plumes](#wave-44-12001200-ultra-hd-3d-volumetric-baroque-fractal-macro-quintet--velvet-garnet-filigree-baroque-nautilus-cinnabar-triplex-amethyst-coral-juliabulb-malachite-gilt--mandelbulb-baroque-plumes)
+  - [Velvet Garnet Filigree](#velvet-garnet-filigree)
+  - [Baroque Nautilus Cinnabar](#baroque-nautilus-cinnabar)
+  - [Triplex Amethyst Coral](#triplex-amethyst-coral)
+  - [Juliabulb Malachite Gilt](#juliabulb-malachite-gilt)
+  - [Mandelbulb Baroque Plumes](#mandelbulb-baroque-plumes)
+- [Wave 43: Kandinsky & Bauhaus Modernist Paper Quartet — Composition VIII Symphony, Circles in a Circle, Yellow-Red-Blue & Klint Solar Altarpiece](#wave-43-kandinsky--bauhaus-modernist-paper-quartet--composition-viii-symphony-circles-in-a-circle-yellow-red-blue--klint-solar-altarpiece)
+  - [Kandinsky Symphony](#kandinsky-symphony)
+  - [Kandinsky Circles in Circle](#kandinsky-circles-in-circle)
+  - [Bauhaus Yellow Red Blue](#bauhaus-yellow-red-blue)
+  - [Klint Bauhaus Altarpiece](#klint-bauhaus-altarpiece)
 - [Wave 42: Claude Monet Light & Shadow Abstract Oil Brushstroke Impression](#wave-42-claude-monet-light--shadow-abstract-oil-brushstroke-impression)
   - [Monet Light Impression](#monet-light-impression)
 - [Wave 41: Dark-Field Silica Radiolaria & 64-Bit HDR Curl-Flow Silk-Smoke Veils Duo](#wave-41-dark-field-silica-radiolaria--64-bit-hdr-curl-flow-silk-smoke-veils-duo)
@@ -357,6 +372,248 @@ go run ./cmd/genart poster -art voronoicrystal -grid 2x2 -panel 360 -theme light
   - [Silk Sky](#silk-sky)
   - [Circle Move](#circle-move)
   - [Random Circle](#random-circle)
+
+---
+
+## Wave 44: 1200×1200 Ultra-HD 3D Volumetric Baroque Fractal Macro Quintet — Velvet Garnet Filigree, Baroque Nautilus Cinnabar, Triplex Amethyst Coral, Juliabulb Malachite Gilt & Mandelbulb Baroque Plumes
+
+### Velvet Garnet Filigree
+
+```go
+package main
+
+import (
+	"image/color"
+
+	"github.com/jdxyw/generativeart"
+	"github.com/jdxyw/generativeart/arts"
+	"github.com/jdxyw/generativeart/common"
+)
+
+func main() {
+	c := generativeart.NewCanva(1200, 1200)
+	c.SetSeed(20264504)
+	c.SetBackground(color.RGBA{R: 38, G: 7, B: 20, A: 255})
+	c.FillBackground()
+	c.SetColorSchema(common.Urushi)
+	c.Draw(arts.NewVelvetGarnetFiligree(8, 12, 1.0))
+	c.ToPNG("velvetgarnetfiligree.png")
+}
+```
+
+![Velvet Garnet Filigree](images/velvetgarnetfiligree.png)
+
+### Baroque Nautilus Cinnabar
+
+```go
+package main
+
+import (
+	"image/color"
+
+	"github.com/jdxyw/generativeart"
+	"github.com/jdxyw/generativeart/arts"
+	"github.com/jdxyw/generativeart/common"
+)
+
+func main() {
+	c := generativeart.NewCanva(1200, 1200)
+	c.SetSeed(20264503)
+	c.SetBackground(color.RGBA{R: 8, G: 30, B: 42, A: 255})
+	c.FillBackground()
+	c.SetColorSchema(common.Dunhuang)
+	c.Draw(arts.NewBaroqueNautilusCinnabar(6, 12, 1.0))
+	c.ToPNG("baroquenautiluscinnabar.png")
+}
+```
+
+![Baroque Nautilus Cinnabar](images/baroquenautiluscinnabar.png)
+
+### Triplex Amethyst Coral
+
+```go
+package main
+
+import (
+	"image/color"
+
+	"github.com/jdxyw/generativeart"
+	"github.com/jdxyw/generativeart/arts"
+	"github.com/jdxyw/generativeart/common"
+)
+
+func main() {
+	c := generativeart.NewCanva(1200, 1200)
+	c.SetSeed(20264502)
+	c.SetBackground(color.RGBA{R: 22, G: 10, B: 44, A: 255})
+	c.FillBackground()
+	c.SetColorSchema(common.Sakura)
+	c.Draw(arts.NewTriplexAmethystCoral(9, 12, 1.0))
+	c.ToPNG("triplexamethystcoral.png")
+}
+```
+
+![Triplex Amethyst Coral](images/triplexamethystcoral.png)
+
+### Juliabulb Malachite Gilt
+
+```go
+package main
+
+import (
+	"image/color"
+
+	"github.com/jdxyw/generativeart"
+	"github.com/jdxyw/generativeart/arts"
+	"github.com/jdxyw/generativeart/common"
+)
+
+func main() {
+	c := generativeart.NewCanva(1200, 1200)
+	c.SetSeed(20264501)
+	c.SetBackground(color.RGBA{R: 7, G: 36, B: 30, A: 255})
+	c.FillBackground()
+	c.SetColorSchema(common.Klimt)
+	c.Draw(arts.NewJuliabulbMalachiteGilt(7, 12, 1.0))
+	c.ToPNG("juliabulbmalachitegilt.png")
+}
+```
+
+![Juliabulb Malachite Gilt](images/juliabulbmalachitegilt.png)
+
+### Mandelbulb Baroque Plumes
+
+```go
+package main
+
+import (
+	"image/color"
+
+	"github.com/jdxyw/generativeart"
+	"github.com/jdxyw/generativeart/arts"
+	"github.com/jdxyw/generativeart/common"
+)
+
+func main() {
+	c := generativeart.NewCanva(1200, 1200)
+	c.SetSeed(20260812)
+	c.SetBackground(color.RGBA{R: 14, G: 24, B: 38, A: 255})
+	c.FillBackground()
+	c.SetColorSchema(common.Canyon)
+	c.Draw(arts.NewMandelbulbBaroquePlumes(8, 12, 1.0))
+	c.ToPNG("mandelbulbbaroqueplumes.png")
+}
+```
+
+![Mandelbulb Baroque Plumes](images/mandelbulbbaroqueplumes.png)
+
+---
+
+## Wave 43: Kandinsky & Bauhaus Modernist Paper Quartet — Composition VIII Symphony, Circles in a Circle, Yellow-Red-Blue & Klint Solar Altarpiece
+
+### Kandinsky Symphony
+
+```go
+package main
+
+import (
+	"image/color"
+
+	"github.com/jdxyw/generativeart"
+	"github.com/jdxyw/generativeart/arts"
+	"github.com/jdxyw/generativeart/common"
+)
+
+func main() {
+	c := generativeart.NewCanva(600, 600)
+	c.SetSeed(20261021)
+	c.SetBackground(color.RGBA{R: 242, G: 236, B: 224, A: 255})
+	c.FillBackground()
+	c.SetColorSchema(common.Bauhaus)
+	c.Draw(arts.NewKandinskySymphony(14, 18, 1.0))
+	c.ToPNG("kandinskysymphony.png")
+}
+```
+
+![Kandinsky Symphony](images/kandinskysymphony.png)
+
+### Kandinsky Circles in Circle
+
+```go
+package main
+
+import (
+	"image/color"
+
+	"github.com/jdxyw/generativeart"
+	"github.com/jdxyw/generativeart/arts"
+	"github.com/jdxyw/generativeart/common"
+)
+
+func main() {
+	c := generativeart.NewCanva(600, 600)
+	c.SetSeed(20261021)
+	c.SetBackground(color.RGBA{R: 242, G: 236, B: 224, A: 255})
+	c.FillBackground()
+	c.SetColorSchema(common.Bauhaus)
+	c.Draw(arts.NewKandinskyCirclesInCircle(24, 2, 1.0))
+	c.ToPNG("kandinskycirclesincircle.png")
+}
+```
+
+![Kandinsky Circles in Circle](images/kandinskycirclesincircle.png)
+
+### Bauhaus Yellow Red Blue
+
+```go
+package main
+
+import (
+	"image/color"
+
+	"github.com/jdxyw/generativeart"
+	"github.com/jdxyw/generativeart/arts"
+	"github.com/jdxyw/generativeart/common"
+)
+
+func main() {
+	c := generativeart.NewCanva(600, 600)
+	c.SetSeed(20261021)
+	c.SetBackground(color.RGBA{R: 242, G: 236, B: 224, A: 255})
+	c.FillBackground()
+	c.SetColorSchema(common.Bauhaus)
+	c.Draw(arts.NewBauhausYellowRedBlue(16, 6, 1.0))
+	c.ToPNG("bauhausyellowredblue.png")
+}
+```
+
+![Bauhaus Yellow Red Blue](images/bauhausyellowredblue.png)
+
+### Klint Bauhaus Altarpiece
+
+```go
+package main
+
+import (
+	"image/color"
+
+	"github.com/jdxyw/generativeart"
+	"github.com/jdxyw/generativeart/arts"
+	"github.com/jdxyw/generativeart/common"
+)
+
+func main() {
+	c := generativeart.NewCanva(600, 600)
+	c.SetSeed(20261021)
+	c.SetBackground(color.RGBA{R: 242, G: 236, B: 224, A: 255})
+	c.FillBackground()
+	c.SetColorSchema(common.Bauhaus)
+	c.Draw(arts.NewKlintBauhausAltarpiece(7, 10, 1.0))
+	c.ToPNG("klintbauhausaltarpiece.png")
+}
+```
+
+![Klint Bauhaus Altarpiece](images/klintbauhausaltarpiece.png)
 
 ---
 

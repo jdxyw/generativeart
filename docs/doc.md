@@ -174,6 +174,11 @@
 	- [Constructivist Loom](#constructivist-loom)
 	- [Constructivist Eclipse](#constructivist-eclipse)
 	- [Constructivist Origami](#constructivist-origami)
+	- [Mandelbulb Baroque Plumes](#mandelbulb-baroque-plumes)
+	- [Juliabulb Malachite Gilt](#juliabulb-malachite-gilt)
+	- [Triplex Amethyst Coral](#triplex-amethyst-coral)
+	- [Baroque Nautilus Cinnabar](#baroque-nautilus-cinnabar)
+	- [Velvet Garnet Filigree](#velvet-garnet-filigree)
 
 ## CLI Tool (`cmd/genart`) & Exhibition Poster Reference
 
@@ -3063,4 +3068,149 @@ mli := arts.NewMonetLightImpression(3400, 1.0, 1.0)
 ```
 
 ![](../images/monetlightimpression.png)
+
+## Kandinsky Symphony
+
+`Kandinsky Symphony` synthesizes a Wassily Kandinsky *Composition VIII* (1923) Bauhaus gouache and India-ink geometric symphony on archival cold-pressed rag paper (`康定斯基《构图八号》包豪斯水粉叠色与圆规墨弦交响乐`), combining RYB spectral subtractive gouache glazing, a counter-changed solar-eclipse hero medallion, an inclined semicircle arcade, and razor-sharp ruling-pen chords.
+
+### parameters
+
+- orbs: Number of RYB-glazed translucent geometric discs and orbs (default `14`).
+- chords: Number of precision India-ink architectural chords and staves (default `18`).
+- grain: Cold-pressed rag paper fiber and wet-edge capillary pooling multiplier (default `1.0`).
+
+```go
+ks := arts.NewKandinskySymphony(14, 18, 1.0)
+```
+
+![](../images/kandinskysymphony.png)
+
+## Kandinsky Circles In Circle
+
+`Kandinsky Circles In Circle` synthesizes a *Circles in a Circle* (1923) Bauhaus watercolor and ink composition (`康定斯基《圆中之圆》双光束翡翠交汇与行星水粉构图`), framing two intersecting yellow-gold and cerulean searchlight beams that glaze into a central viridian-emerald diamond inside a heavy India-ink master ring alongside 24 planetary orbs.
+
+### parameters
+
+- orbs: Number of RYB-glazed planetary watercolor discs (default `24`).
+- beams: Number of diagonal translucent searchlight beams (default `2`).
+- grain: Paper fiber and capillary rim pooling multiplier (default `1.0`).
+
+```go
+kcic := arts.NewKandinskyCirclesInCircle(24, 2, 1.0)
+```
+
+![](../images/kandinskycirclesincircle.png)
+
+## Bauhaus Yellow Red Blue
+
+`Bauhaus Yellow Red Blue` unites Kandinsky's *Yellow-Red-Blue* (1925) and *On White II* (1923) (`康定斯基《黄红蓝·白上之二》双极张力与悬浮墨矛构图`), balancing sunlit chrome-yellow architectural spires on the left, a floating diagonal carbon-ink cross-lance at center, and a Prussian-blue eclipse sphere with a variable-width serpentine calligraphic ribbon on the right.
+
+### parameters
+
+- planes: Number of translucent RYB architectural planes and discs (default `16`).
+- ribbons: Number of calligraphic ink ribbons and compass arcs (default `6`).
+- grain: Archival rag paper texture multiplier (default `1.0`).
+
+```go
+byrb := arts.NewBauhausYellowRedBlue(16, 6, 1.0)
+```
+
+![](../images/bauhausyellowredblue.png)
+
+## Klint Bauhaus Altarpiece
+
+`Klint Bauhaus Altarpiece` fuses Hilma af Klint's *Altarpieces* (1915) with Weimar Bauhaus geometry (`希尔玛·克林特与包豪斯黄金圣殿：双极日月蚀与彩虹弧桥`), crowning a golden-ratio vermilion-gold stepped pyramid with a split solar-lunar cosmic medallion and an asymmetric 4-band translucent rainbow arc bridge.
+
+### parameters
+
+- tiers: Number of golden-ratio stepped pyramid elevation tiers (default `7`).
+- rings: Number of concentric astronomical orbit and eclipse rings (default `10`).
+- grain: Cold-pressed rag paper texture multiplier (default `1.0`).
+
+```go
+kba := arts.NewKlintBauhausAltarpiece(7, 10, 1.0)
+```
+
+![](../images/klintbauhausaltarpiece.png)
+
+## Mandelbulb Baroque Plumes
+
+`Mandelbulb Baroque Plumes` raymarches a 3D Triplex Power-8 Mandelbulb macro sculpture (`三维八阶曼德球巴洛克金珀卷羽与石青流槽微距雕塑`) via Part XII's 2×2 RGSS thin-lens 3D SDF raymarcher, 32-tap Vogel optical bokeh, and FidelityFX Contrast-Adaptive Sharpening (CAS), juxtaposing glossy fluted Prussian-cerulean hyperbolic canyons against tack-sharp 8-fold golden-amber and cream-ivory Baroque Romanesco crowns.
+
+### parameters
+
+- power: Triplex spherical exponent of the 3D Mandelbulb (default `8`).
+- iterations: Maximum 3D escape-fold iterations (default `12`).
+- twistAmp: Axial S-swirl and polar twist multiplier (default `1.0`).
+
+```go
+mbp := arts.NewMandelbulbBaroquePlumes(8, 12, 1.0)
+```
+
+![](../images/mandelbulbbaroqueplumes.png)
+
+## Juliabulb Malachite Gilt
+
+`Juliabulb Malachite Gilt` raymarches a 3D Power-7 Hybrid Mandelbulb-Juliabulb macro sculpture (`三维七阶孔雀石翡翠流缎与24K琥珀鎏金巴洛克微距雕塑`) with Kaplanyan Geometric Specular AA, pairing mirror-glossy imperial malachite-jade fluted canyons and Meissen porcelain-ivory crests with 24K honey-gold Baroque rosette crowns.
+
+### parameters
+
+- power: Triplex spherical exponent (default `7`).
+- iterations: Maximum 3D fold-escape iterations (default `12`).
+- twistAmp: Axial S-swirl and polar twist multiplier (default `1.0`).
+
+```go
+jmg := arts.NewJuliabulbMalachiteGilt(7, 12, 1.0)
+```
+
+![](../images/juliabulbmalachitegilt.png)
+
+## Triplex Amethyst Coral
+
+`Triplex Amethyst Coral` raymarches a 3D Power-9 parity-folded Triplex macro sculpture (`三维九阶拜占庭紫晶丝绒与暖阳珊瑚粉珀细蕾丝微距雕塑`), pairing deep Byzantium-amethyst velvet vortex flutes with whipped mother-of-pearl silk collars and sunlit rose-coral lace plumes.
+
+### parameters
+
+- power: Triplex spherical exponent (default `9`).
+- iterations: Maximum 3D fold-escape iterations (default `12`).
+- twistAmp: Alternating parity fold and polar twist multiplier (default `1.0`).
+
+```go
+tac := arts.NewTriplexAmethystCoral(9, 12, 1.0)
+```
+
+![](../images/triplexamethystcoral.png)
+
+## Baroque Nautilus Cinnabar
+
+`Baroque Nautilus Cinnabar` raymarches a 3D Power-6 Nautilus-vault Hybrid Bulb macro sculpture (`三维六阶深海翠鸟青釉旋池与象牙螺翼朱砂赤铜分形拱廊`), arching a sweeping ivory-nacre shell wing over kingfisher peacock-cyan satin whirlpools and fiery cinnabar-copper Romanesco reefs.
+
+### parameters
+
+- power: Triplex spherical exponent (default `6`).
+- iterations: Maximum 3D fold-escape iterations (default `12`).
+- twistAmp: Spiral shell torsion multiplier (default `1.0`).
+
+```go
+bnc := arts.NewBaroqueNautilusCinnabar(6, 12, 1.0)
+```
+
+![](../images/baroquenautiluscinnabar.png)
+
+## Velvet Garnet Filigree
+
+`Velvet Garnet Filigree` raymarches a 3D Power-8 contra-braided Hybrid Juliabulb macro sculpture (`三维八阶波尔多深红宝石流缎与卡拉拉雪花石膏暖金八角花章`), pairing liquid-glossy claret-burgundy satin channels with Carrara-alabaster silk collars and a 24K champagne-gold 8-spoked medallion.
+
+### parameters
+
+- power: Triplex spherical exponent (default `8`).
+- iterations: Maximum 3D fold-escape iterations (default `12`).
+- twistAmp: Contra-braided torsion multiplier (default `1.0`).
+
+```go
+vgf := arts.NewVelvetGarnetFiligree(8, 12, 1.0)
+```
+
+![](../images/velvetgarnetfiligree.png)
+
 

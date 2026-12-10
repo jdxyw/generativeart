@@ -507,6 +507,42 @@ func paramBool(p map[string]interface{}, key string, def bool) bool {
 }
 
 var registry = []ArtDescriptor{
+	// Wave 44: 1200x1200 Ultra-HD 3D Volumetric Baroque Fractal Macro Quintet
+	{
+		ID: "velvetgarnetfiligree", StructName: "velvetGarnetFiligree", Category: "chaos",
+		DefaultBG: color.RGBA{38, 7, 20, 255}, DefaultPal: "urushi",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewVelvetGarnetFiligree(paramInt(p, "power", 8), paramInt(p, "iterations", 12), paramFloat(p, "twistAmp", 1.0))
+		},
+	},
+	{
+		ID: "baroquenautiluscinnabar", StructName: "baroqueNautilusCinnabar", Category: "chaos",
+		DefaultBG: color.RGBA{8, 30, 42, 255}, DefaultPal: "dunhuang",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewBaroqueNautilusCinnabar(paramInt(p, "power", 6), paramInt(p, "iterations", 12), paramFloat(p, "twistAmp", 1.0))
+		},
+	},
+	{
+		ID: "triplexamethystcoral", StructName: "triplexAmethystCoral", Category: "chaos",
+		DefaultBG: color.RGBA{22, 10, 44, 255}, DefaultPal: "sakura",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewTriplexAmethystCoral(paramInt(p, "power", 9), paramInt(p, "iterations", 12), paramFloat(p, "twistAmp", 1.0))
+		},
+	},
+	{
+		ID: "juliabulbmalachitegilt", StructName: "juliabulbMalachiteGilt", Category: "chaos",
+		DefaultBG: color.RGBA{7, 36, 30, 255}, DefaultPal: "klimt",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewJuliabulbMalachiteGilt(paramInt(p, "power", 7), paramInt(p, "iterations", 12), paramFloat(p, "twistAmp", 1.0))
+		},
+	},
+	{
+		ID: "mandelbulbbaroqueplumes", StructName: "mandelbulbBaroquePlumes", Category: "chaos",
+		DefaultBG: color.RGBA{14, 24, 38, 255}, DefaultPal: "canyon",
+		Build: func(p map[string]interface{}) generativeart.Engine {
+			return NewMandelbulbBaroquePlumes(paramInt(p, "power", 8), paramInt(p, "iterations", 12), paramFloat(p, "twistAmp", 1.0))
+		},
+	},
 	// Wave 43: Kandinsky & Bauhaus Modernist Paper Quartet (KandinskySymphony + 3 sister compositions)
 	{
 		ID: "kandinskysymphony", StructName: "kandinskySymphony", Category: "media",

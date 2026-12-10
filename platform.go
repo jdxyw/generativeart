@@ -433,7 +433,16 @@ func buildSharedAnimationPaletteWithLimit(srcFrames []*image.RGBA, maxOpaque int
 // WriteGIF encodes the recorded timelapse frames (or the current canvas image if no
 // timelapse frames were recorded) as a flicker-free looping animated GIF to w.
 func (c *Canva) WriteGIF(w io.Writer, delayCentiseconds int) error {
-	return c.WriteGIFWithColors(w, delayCentiseconds, 31)
+	return c.WriteGIFWithColors(w, delayCentiseconds, 255)
+}
+
+// bayer4x4TwoBit holds a deterministic 4x4 ordered dither matrix in [0..3] to bridge
+// the 2-LSB (6-bit LUT) quantization step without introducing temporal frame-to-frame grain.
+var bayer4x4TwoBit = [16]int{
+	0, 2, 0, 2,
+	3, 1, 3, 1,
+	0, 2, 1, 3,
+	3, 1, 2, 0,
 }
 
 // WriteGIFWithColors encodes the recorded timelapse frames as a looping animated GIF to w
@@ -455,6 +464,7 @@ func (c *Canva) WriteGIFWithColors(w io.Writer, delayCentiseconds, maxOpaqueColo
 
 	sharedPal, lut, centers := buildSharedAnimationPaletteWithLimit(srcFrames, maxOpaqueColors)
 	transIdx := uint8(len(sharedPal) - 1)
+	highGamut := len(centers) >= 128
 
 	outGIF := &gif.GIF{
 		Image:     make([]*image.Paletted, len(srcFrames)),
@@ -476,26 +486,44 @@ func (c *Canva) WriteGIFWithColors(w io.Writer, delayCentiseconds, maxOpaqueColo
 			for y := 0; y < fh; y++ {
 				srcOff := y * src.Stride
 				dstOff := y * pm.Stride
+				bRow := (y & 3) << 2
 				for x := 0; x < fw; x++ {
 					r0 := int(src.Pix[srcOff+x*4+0])
 					g0 := int(src.Pix[srcOff+x*4+1])
 					b0 := int(src.Pix[srcOff+x*4+2])
-					baseKey := ((r0 >> 2) << 12) | ((g0 >> 2) << 6) | (b0 >> 2)
-					idx0 := lut[baseKey]
-					if x > 0 {
-						prevIdx := pm.Pix[dstOff+x-1]
-						if prevIdx != idx0 && int(prevIdx) < len(centers) {
-							pcPrev := centers[prevIdx]
-							dr := r0 - pcPrev[0]
-							dg := g0 - pcPrev[1]
-							db := b0 - pcPrev[2]
-							// Horizontal LZW run-coherence: preserve continuous scanline runs when within 1-2 LSBs
-							if 3*dr*dr+4*dg*dg+2*db*db <= 220 {
-								idx0 = prevIdx
+					if highGamut {
+						d := bayer4x4TwoBit[bRow|(x&3)]
+						rD := r0 + d
+						if rD > 255 {
+							rD = 255
+						}
+						gD := g0 + d
+						if gD > 255 {
+							gD = 255
+						}
+						bD := b0 + d
+						if bD > 255 {
+							bD = 255
+						}
+						baseKey := ((rD >> 2) << 12) | ((gD >> 2) << 6) | (bD >> 2)
+						pm.Pix[dstOff+x] = lut[baseKey]
+					} else {
+						baseKey := ((r0 >> 2) << 12) | ((g0 >> 2) << 6) | (b0 >> 2)
+						idx0 := lut[baseKey]
+						if x > 0 {
+							prevIdx := pm.Pix[dstOff+x-1]
+							if prevIdx != idx0 && int(prevIdx) < len(centers) {
+								pcPrev := centers[prevIdx]
+								dr := r0 - pcPrev[0]
+								dg := g0 - pcPrev[1]
+								db := b0 - pcPrev[2]
+								if 3*dr*dr+4*dg*dg+2*db*db <= 220 {
+									idx0 = prevIdx
+								}
 							}
 						}
+						pm.Pix[dstOff+x] = idx0
 					}
-					pm.Pix[dstOff+x] = idx0
 				}
 			}
 			outGIF.Image[frameIdx] = pm
@@ -504,9 +532,6 @@ func (c *Canva) WriteGIFWithColors(w io.Writer, delayCentiseconds, maxOpaqueColo
 	wg.Wait()
 
 	// GIF89a Inter-Frame Delta Transparency Coding (DisposalNone):
-	// Any pixel in frame i > 0 whose quantized palette index or perceptual RGB matches
-	// the currently displayed pixel from frames 0..i-1 is encoded as transIdx (255),
-	// converting unchanged regions into long runs of 255 for 2x-5x LZW compression.
 	if len(srcFrames) > 1 {
 		b0 := srcFrames[0].Bounds()
 		fw, fh := b0.Dx(), b0.Dy()
@@ -544,27 +569,29 @@ func (c *Canva) WriteGIFWithColors(w io.Writer, delayCentiseconds, maxOpaqueColo
 					r := int(sf.Pix[sOff+x*4+0])
 					g := int(sf.Pix[sOff+x*4+1])
 					bl := int(sf.Pix[sOff+x*4+2])
-					prev := canvasRGB[pos]
-					dr := r - int(prev[0])
-					dg := g - int(prev[1])
-					db := bl - int(prev[2])
-					if 3*dr*dr+4*dg*dg+2*db*db <= 240 {
-						pm.Pix[rowOff+x] = transIdx
-					} else {
-						canvasIdx[pos] = idx
-						canvasRGB[pos] = [3]uint8{uint8(r), uint8(g), uint8(bl)}
-						if x < minX {
-							minX = x
+					if !highGamut {
+						prev := canvasRGB[pos]
+						dr := r - int(prev[0])
+						dg := g - int(prev[1])
+						db := bl - int(prev[2])
+						if 3*dr*dr+4*dg*dg+2*db*db <= 240 {
+							pm.Pix[rowOff+x] = transIdx
+							continue
 						}
-						if x > maxX {
-							maxX = x
-						}
-						if y < minY {
-							minY = y
-						}
-						if y > maxY {
-							maxY = y
-						}
+					}
+					canvasIdx[pos] = idx
+					canvasRGB[pos] = [3]uint8{uint8(r), uint8(g), uint8(bl)}
+					if x < minX {
+						minX = x
+					}
+					if x > maxX {
+						maxX = x
+					}
+					if y < minY {
+						minY = y
+					}
+					if y > maxY {
+						maxY = y
 					}
 				}
 			}
@@ -581,7 +608,7 @@ func (c *Canva) WriteGIFWithColors(w io.Writer, delayCentiseconds, maxOpaqueColo
 
 // ToGIF saves the recorded timelapse frames (or current image) as an animated GIF at fpath.
 func (c *Canva) ToGIF(fpath string, delayCentiseconds int) error {
-	return c.ToGIFWithColors(fpath, delayCentiseconds, 31)
+	return c.ToGIFWithColors(fpath, delayCentiseconds, 255)
 }
 
 // ToGIFWithColors saves the recorded timelapse frames as an animated GIF at fpath with up to maxOpaqueColors.

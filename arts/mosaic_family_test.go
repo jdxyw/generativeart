@@ -146,6 +146,11 @@ func TestMosaicFamilyGenerators(t *testing.T) {
 		{"KandinskyCirclesInCircle", NewKandinskyCirclesInCircle(24, 2, 1.0)},
 		{"BauhausYellowRedBlue", NewBauhausYellowRedBlue(16, 6, 1.0)},
 		{"KlintBauhausAltarpiece", NewKlintBauhausAltarpiece(7, 10, 1.0)},
+		{"VelvetGarnetFiligree", NewVelvetGarnetFiligree(8, 12, 1.0)},
+		{"BaroqueNautilusCinnabar", NewBaroqueNautilusCinnabar(6, 12, 1.0)},
+		{"TriplexAmethystCoral", NewTriplexAmethystCoral(9, 12, 1.0)},
+		{"JuliabulbMalachiteGilt", NewJuliabulbMalachiteGilt(7, 12, 1.0)},
+		{"MandelbulbBaroquePlumes", NewMandelbulbBaroquePlumes(8, 12, 1.0)},
 	}
 
 	for _, tc := range cases {
